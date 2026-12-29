@@ -1,0 +1,1205 @@
+[
+  {
+    "id": "prod-super-01",
+    "industry": "supermarket",
+    "title": "Organic Hass Avocados (Ripe & Ready)",
+    "brand": "GreenHarvest",
+    "category": "Fresh Produce",
+    "price": 249,
+    "originalPrice": 320,
+    "rating": 4.8,
+    "reviewsCount": 312,
+    "inStock": true,
+    "badge": "Farm Fresh",
+    "freshnessTag": "Harvested Today · 6 AM",
+    "image": "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Creamy, buttery Hass avocados sourced directly from Nilgiri organic orchards. Hand-graded for ripeness so you can slice and serve immediately.",
+    "variants": {
+      "sizes": ["Pack of 2", "Pack of 4", "1 kg Crate"]
+    },
+    "specs": {
+      "Origin": "Coonoor, Nilgiris",
+      "Certification": "NPOP Organic",
+      "Shelf Life": "4–5 Days Chilled",
+      "Delivery": "20-Min Express Eligible"
+    }
+  },
+  {
+    "id": "prod-super-02",
+    "industry": "supermarket",
+    "title": "Hydroponic Baby Spinach & Kale Mix",
+    "brand": "LeafCraft",
+    "category": "Fresh Produce",
+    "price": 129,
+    "originalPrice": 165,
+    "rating": 4.7,
+    "reviewsCount": 198,
+    "inStock": true,
+    "badge": "Zero Pesticide",
+    "freshnessTag": "Chilled Cold-Pack",
+    "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Triple-washed crisp baby spinach and curly kale grown inside climate-controlled hydroponic domes with 90% less water.",
+    "variants": {
+      "sizes": ["200g", "400g", "1kg"]
+    },
+    "specs": {
+      "Farming": "Soil-Free Hydroponic",
+      "Ready to Eat": "Pre-washed & Spin Dried",
+      "Shelf Life": "5 Days Refrigerated"
+    }
+  },
+  {
+    "id": "prod-super-03",
+    "industry": "supermarket",
+    "title": "Artisan Country Sourdough Loaf",
+    "brand": "Boulangerie Co.",
+    "category": "Dairy & Bakery",
+    "price": 195,
+    "originalPrice": 240,
+    "rating": 4.9,
+    "reviewsCount": 274,
+    "inStock": true,
+    "badge": "Baked Morning",
+    "freshnessTag": "36-Hr Wild Ferment",
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Crackly caramelized crust with an open airy crumb, naturally leavened for 36 hours using stone-ground organic wheat and sea salt.",
+    "variants": {
+      "sizes": ["400g Whole", "400g Sliced", "800g Family"]
+    },
+    "specs": {
+      "Preservatives": "Zero Added Yeast or Sugar",
+      "Ingredients": "Stone-Milled Flour, Water, Sea Salt",
+      "Shelf Life": "3 Days Room Temp"
+    }
+  },
+  {
+    "id": "prod-super-04",
+    "industry": "supermarket",
+    "title": "A2 Gir Cow Fresh Farm Milk (Glass Bottle)",
+    "brand": "PasturePure",
+    "category": "Dairy & Bakery",
+    "price": 115,
+    "originalPrice": 135,
+    "rating": 4.8,
+    "reviewsCount": 420,
+    "inStock": true,
+    "badge": "Daily Essential",
+    "freshnessTag": "Delivered 6 AM",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Unprocessed, non-homogenized A2 milk from free-grazing Gir cows bottled chilled inside returnable UV-safe glass bottles.",
+    "variants": {
+      "sizes": ["500ml", "1 Litre", "2 × 1 Litre"]
+    },
+    "specs": {
+      "Fat Content": "4.2% Naturally Rich",
+      "Antibiotic Free": "Lab Verified Daily",
+      "Packaging": "Eco Glass Bottle"
+    }
+  },
+  {
+    "id": "prod-super-05",
+    "industry": "supermarket",
+    "title": "Aged Himalayan Basmati Rice (Extra Long)",
+    "brand": "GrainReserve",
+    "category": "Pantry Staples",
+    "price": 389,
+    "originalPrice": 460,
+    "rating": 4.8,
+    "reviewsCount": 265,
+    "inStock": true,
+    "badge": "Bestseller",
+    "freshnessTag": "24-Mo Naturally Aged",
+    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Slender 8.4mm aromatic basmati grains harvested from the foothills of Uttarakhand and naturally aged for fluffy, non-sticky biryanis.",
+    "variants": {
+      "sizes": ["1kg", "2kg", "5kg Bag"]
+    },
+    "specs": {
+      "Grain Length": "8.4mm Uncooked Extra Long",
+      "Origin": "Dehradun Valley",
+      "Shelf Life": "24 Months"
+    }
+  },
+  {
+    "id": "prod-super-06",
+    "industry": "supermarket",
+    "title": "Cold-Pressed Extra Virgin Olive Oil",
+    "brand": "TerraMill",
+    "category": "Pantry Staples",
+    "price": 699,
+    "originalPrice": 899,
+    "rating": 4.7,
+    "reviewsCount": 144,
+    "inStock": true,
+    "badge": "Flash Deal",
+    "freshnessTag": "First Cold Extraction",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Low-acidity (<0.3%) peppery extra virgin olive oil pressed within 4 hours of harvest, ideal for dressings, sourdough dipping, and light sautéing.",
+    "variants": {
+      "sizes": ["500ml", "1 Litre", "2 Litre Tin"]
+    },
+    "specs": {
+      "Acidity": "0.28% Max",
+      "Smoke Point": "195°C",
+      "Bottle": "Dark UV Glass"
+    }
+  },
+  {
+    "id": "prod-super-07",
+    "industry": "supermarket",
+    "title": "Cold-Pressed Valencia Orange Juice",
+    "brand": "SunSip",
+    "category": "Beverages",
+    "price": 179,
+    "originalPrice": 220,
+    "rating": 4.8,
+    "reviewsCount": 189,
+    "inStock": true,
+    "badge": "No Added Sugar",
+    "freshnessTag": "HPP Cold Bottled",
+    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "100% pure Valencia oranges hydraulic-pressed with zero concentrates, added sugar, or pasteurization heat to retain live vitamin C.",
+    "variants": {
+      "sizes": ["250ml", "500ml", "1 Litre"]
+    },
+    "specs": {
+      "Oranges Used": "1.2kg per Litre",
+      "Added Sugar": "0g",
+      "Keep Chilled": "2–4°C"
+    }
+  },
+  {
+    "id": "prod-super-08",
+    "industry": "supermarket",
+    "title": "Single-Origin Malabar Roasted Coffee Beans",
+    "brand": "EstateRoast",
+    "category": "Beverages",
+    "price": 449,
+    "originalPrice": 550,
+    "rating": 4.9,
+    "reviewsCount": 231,
+    "inStock": true,
+    "badge": "Roast-to-Order",
+    "freshnessTag": "Roasted This Week",
+    "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Shade-grown Arabica medium-dark roast carrying velvety dark chocolate, toasted almond, and subtle wild honey tasting notes.",
+    "variants": {
+      "sizes": ["250g Whole", "250g Ground", "500g Bag"]
+    },
+    "specs": {
+      "Altitude": "1,400m Chikmagalur",
+      "Roast Level": "Medium-Dark",
+      "Tasting Notes": "Cocoa, Almond, Honey"
+    }
+  },
+
+  {
+    "id": "prod-cer-01",
+    "industry": "ceramics",
+    "title": "Speckled Stoneware 12-Piece Dinnerware Set",
+    "brand": "Kiln Studio",
+    "category": "Dinnerware",
+    "price": 4899,
+    "originalPrice": 5999,
+    "rating": 4.9,
+    "reviewsCount": 148,
+    "inStock": true,
+    "badge": "Set Saves 18%",
+    "careTags": ["Dishwasher Safe", "Microwave Safe", "Lead-Free"],
+    "image": "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Wheel-thrown high-fired iron stoneware featuring organic speckled glaze and unglazed raw clay rims. Includes 4 dinner plates, 4 quarter plates, and 4 cereal bowls.",
+    "variants": {
+      "colors": [
+        { "name": "Speckled Oat", "hex": "#E7DFD3" },
+        { "name": "Moss Celadon", "hex": "#839788" },
+        { "name": "Charcoal Slate", "hex": "#333333" }
+      ],
+      "sizes": ["Set of 4", "Set of 12", "Set of 24"]
+    },
+    "specs": {
+      "Material": "Vitrified Iron Stoneware (1280°C)",
+      "Includes": "Dinner, Side & Bowl Pieces",
+      "Care": "Dishwasher, Oven & Microwave Safe",
+      "Packing": "Zero-Breakage Double Box"
+    }
+  },
+  {
+    "id": "prod-cer-02",
+    "industry": "ceramics",
+    "title": "Fluted Matte Pasta & Ramen Plates (Pair)",
+    "brand": "TerraForm",
+    "category": "Dinnerware",
+    "price": 1599,
+    "originalPrice": 1999,
+    "rating": 4.8,
+    "reviewsCount": 92,
+    "inStock": true,
+    "badge": "Bestseller",
+    "careTags": ["Oven Safe", "Hand-Glazed"],
+    "image": "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Wide shallow rimmed bowls crafted to frame brothy ramen, creamy pastas, and vibrant harvest salads while retaining warmth longer.",
+    "variants": {
+      "colors": [
+        { "name": "Chalk Matte", "hex": "#F1EFEA" },
+        { "name": "Raw Clay", "hex": "#A66A4B" },
+        { "name": "Cobalt Ink", "hex": "#1D4ED8" }
+      ],
+      "sizes": ["Pair (2 pcs)", "Set of 4"]
+    },
+    "specs": {
+      "Diameter": "24 cm × 5.2 cm Deep",
+      "Glaze": "Food-Safe Satin Matte",
+      "Origin": "Handcrafted in Jaipur"
+    }
+  },
+  {
+    "id": "prod-cer-03",
+    "industry": "ceramics",
+    "title": "Hand-Thrown Pour-Over Coffee Mug",
+    "brand": "Kiln Studio",
+    "category": "Mugs & Cups",
+    "price": 699,
+    "originalPrice": 899,
+    "rating": 4.9,
+    "reviewsCount": 216,
+    "inStock": true,
+    "badge": "Staff Pick",
+    "careTags": ["Dishwasher Safe", "Lead-Free"],
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Ergonomically curved thumb handle and tapered lip keep filter coffee piping hot while resting naturally in both palms.",
+    "variants": {
+      "colors": [
+        { "name": "Warm Sand", "hex": "#D8CBBA" },
+        { "name": "Forest Pine", "hex": "#355245" },
+        { "name": "Burnt Ochre", "hex": "#B45309" }
+      ],
+      "sizes": ["280ml Single", "Pair (2 × 280ml)"]
+    },
+    "specs": {
+      "Capacity": "280 ml",
+      "Weight": "310 g Balanced Feel",
+      "Care": "Microwave & Dishwasher Safe"
+    }
+  },
+  {
+    "id": "prod-cer-04",
+    "industry": "ceramics",
+    "title": "Ribbed Terracotta Arch Sculptural Vase",
+    "brand": "Atelier Clay",
+    "category": "Vases",
+    "price": 2199,
+    "originalPrice": 2799,
+    "rating": 4.8,
+    "reviewsCount": 77,
+    "inStock": true,
+    "badge": "Limited Batch",
+    "careTags": ["Waterproof Sealed", "Hand-Built"],
+    "image": "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Architectural hollow-arch vase glazed waterproof on the interior so it works effortlessly with dried pampas or fresh botanical stems.",
+    "variants": {
+      "colors": [
+        { "name": "Terracotta", "hex": "#B86644" },
+        { "name": "Travertine", "hex": "#E3DACB" }
+      ],
+      "sizes": ["22 cm Tall", "30 cm Statement"]
+    },
+    "specs": {
+      "Dimensions": "22 × 16 × 7 cm",
+      "Interior": "Waterproof Clear Sealed",
+      "Finish": "Tactile Ribbed Matte"
+    }
+  },
+  {
+    "id": "prod-cer-05",
+    "industry": "ceramics",
+    "title": "Minimalist Flared Amphora Vessel",
+    "brand": "Atelier Clay",
+    "category": "Vases",
+    "price": 2699,
+    "originalPrice": 3299,
+    "rating": 4.7,
+    "reviewsCount": 53,
+    "inStock": true,
+    "careTags": ["Artisan Signed", "Eco Wrapped"],
+    "image": "https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Inspired by Mediterranean storage jars, each amphora is coiled by hand and finished with mineral ash glaze for one-of-a-kind mottling.",
+    "variants": {
+      "colors": [
+        { "name": "Ash Cream", "hex": "#E5DDD0" },
+        { "name": "Obsidian", "hex": "#27272A" }
+      ],
+      "sizes": ["Standard (26cm)"]
+    },
+    "specs": {
+      "Craft": "Hand-Coiled Stoneware",
+      "Base": "Cork Felt Protected Foot",
+      "Signature": "Stamped Batch No."
+    }
+  },
+  {
+    "id": "prod-cer-06",
+    "industry": "ceramics",
+    "title": "Celadon Ceremonial Matcha Bowl (Chawan)",
+    "brand": "TerraForm",
+    "category": "Serving Bowls",
+    "price": 1299,
+    "originalPrice": 1650,
+    "rating": 4.9,
+    "reviewsCount": 89,
+    "inStock": true,
+    "badge": "New Glaze",
+    "careTags": ["Food Safe", "Hand-Dipped"],
+    "image": "https://images.unsplash.com/photo-1594125674956-61a9b49c8ecc?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1594125674956-61a9b49c8ecc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Wide flat base shaped specifically to whisk ceremonial matcha effortlessly into velvety microfoam while showing off a translucent crackle glaze.",
+    "variants": {
+      "colors": [
+        { "name": "Jade Celadon", "hex": "#8DA894" },
+        { "name": "Blush Stone", "hex": "#DEC2B8" }
+      ],
+      "sizes": ["450ml Bowl"]
+    },
+    "specs": {
+      "Capacity": "450 ml",
+      "Diameter": "12.5 cm × 7.5 cm",
+      "Care": "Hand Wash Recommended"
+    }
+  },
+  {
+    "id": "prod-cer-07",
+    "industry": "ceramics",
+    "title": "Artisan Espresso Demitasse & Saucer Set",
+    "brand": "Kiln Studio",
+    "category": "Mugs & Cups",
+    "price": 1449,
+    "originalPrice": 1899,
+    "rating": 4.8,
+    "reviewsCount": 112,
+    "inStock": true,
+    "careTags": ["Dishwasher Safe", "Stackable"],
+    "image": "https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Thick-walled 90ml porcelain cups that hold crema intact and pre-warm fast on espresso machines. Sold with dimpled stoneware saucers.",
+    "variants": {
+      "colors": [
+        { "name": "Delft Cobalt", "hex": "#1E40AF" },
+        { "name": "Ivory Speck", "hex": "#EFE9DD" }
+      ],
+      "sizes": ["Pair (2 Sets)", "Cafe Box (4 Sets)"]
+    },
+    "specs": {
+      "Capacity": "90 ml Double Espresso",
+      "Stacking": "Cafe-Ready Flat Foot",
+      "Care": "Commercial Dishwasher Safe"
+    }
+  },
+  {
+    "id": "prod-cer-08",
+    "industry": "ceramics",
+    "title": "Pedestal Fruit & Centerpiece Serving Bowl",
+    "brand": "Atelier Clay",
+    "category": "Serving Bowls",
+    "price": 2499,
+    "originalPrice": 3100,
+    "rating": 4.7,
+    "reviewsCount": 64,
+    "inStock": false,
+    "badge": "Next Kiln Soon",
+    "careTags": ["Centerpiece", "Lead-Free"],
+    "image": "https://images.unsplash.com/photo-1615486511484-92e172cc4fe0?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1615486511484-92e172cc4fe0?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Elevated footed serving bowl that gives dining tables a sculptural silhouette for seasonal citrus, sourdough boules, or shared salads.",
+    "variants": {
+      "colors": [
+        { "name": "Raw Linen", "hex": "#DDD5C6" },
+        { "name": "Slate Noir", "hex": "#1F2937" }
+      ],
+      "sizes": ["28 cm Diameter"]
+    },
+    "specs": {
+      "Dimensions": "28 cm Wide × 11 cm High",
+      "Weight": "1.3 kg Solid Foot",
+      "Care": "Dishwasher Safe"
+    }
+  },
+
+  {
+    "id": "prod-med-01",
+    "industry": "medical",
+    "title": "RapidRelief Paracetamol 650mg Tablets",
+    "brand": "MedCore Labs",
+    "category": "OTC & Relief",
+    "price": 45,
+    "originalPrice": 55,
+    "rating": 4.9,
+    "reviewsCount": 512,
+    "inStock": true,
+    "badge": "OTC",
+    "rxRequired": false,
+    "saltComposition": "Paracetamol IP 650 mg",
+    "expiryDate": "Oct 2028",
+    "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Fast-acting analgesic and antipyretic tablets for fever, headache, body ache, and post-vaccination discomfort. Gentle on the stomach.",
+    "variants": {
+      "sizes": ["Strip of 15", "Box of 30", "Family Pack (60)"]
+    },
+    "specs": {
+      "Salt Composition": "Paracetamol IP 650 mg",
+      "Prescription": "Not Required (OTC)",
+      "Storage": "Store below 30°C dry",
+      "Batch Expiry": "Oct 2028"
+    }
+  },
+  {
+    "id": "prod-med-02",
+    "industry": "medical",
+    "title": "CliniSense Automatic Upper-Arm BP Monitor",
+    "brand": "Omron / CareTech",
+    "category": "Devices",
+    "price": 2199,
+    "originalPrice": 2999,
+    "rating": 4.8,
+    "reviewsCount": 284,
+    "inStock": true,
+    "badge": "Clinically Validated",
+    "rxRequired": false,
+    "saltComposition": "Oscillometric Digital Cuff (22–42 cm)",
+    "expiryDate": "5-Yr Warranty",
+    "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Hospital-grade Intellisense upper-arm blood pressure monitor with irregular heartbeat alert, dual-user 120-reading memory, and wide-range cuff.",
+    "variants": {
+      "sizes": ["Standard Cuff", "Wide Cuff + Adapter"]
+    },
+    "specs": {
+      "Accuracy": "±3 mmHg Pressure",
+      "Memory": "2 Users × 60 Readings",
+      "Power": "USB-C + 4× AA Batteries",
+      "Warranty": "5 Years Official"
+    }
+  },
+  {
+    "id": "prod-med-03",
+    "industry": "medical",
+    "title": "AmoxyCare 625mg Duo Antibiotic Tablets",
+    "brand": "HealPharma",
+    "category": "OTC & Relief",
+    "price": 189,
+    "originalPrice": 225,
+    "rating": 4.7,
+    "reviewsCount": 141,
+    "inStock": true,
+    "badge": "Rx Required",
+    "rxRequired": true,
+    "saltComposition": "Amoxycillin 500mg + Clavulanic Acid 125mg",
+    "expiryDate": "Aug 2027",
+    "image": "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Broad-spectrum prescription antibiotic indicated for bacterial respiratory, sinus, and skin infections. Requires valid doctor prescription upload.",
+    "variants": {
+      "sizes": ["Strip of 10 Tabs", "Course of 20 Tabs"]
+    },
+    "specs": {
+      "Salt Composition": "Amoxycillin 500mg + Clavulanate 125mg",
+      "Prescription": "Mandatory (Schedule H)",
+      "Batch Expiry": "Aug 2027"
+    }
+  },
+  {
+    "id": "prod-med-04",
+    "industry": "medical",
+    "title": "VitalD3 60,000 IU Cholecalciferol Softgels",
+    "brand": "NutraVeda",
+    "category": "Supplements",
+    "price": 279,
+    "originalPrice": 360,
+    "rating": 4.9,
+    "reviewsCount": 334,
+    "inStock": true,
+    "badge": "Doctor Pick",
+    "rxRequired": false,
+    "saltComposition": "Cholecalciferol (Vitamin D3) 60,000 IU",
+    "expiryDate": "Jan 2028",
+    "image": "https://images.unsplash.com/photo-1550572017-edd951aa8f72?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1550572017-edd951aa8f72?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "High-absorption oil-based Vitamin D3 softgels formulated for weekly supplementation supporting bone density, muscle strength, and immunity.",
+    "variants": {
+      "sizes": ["8 Softgels (2 Mo)", "16 Softgels (4 Mo)"]
+    },
+    "specs": {
+      "Strength": "60,000 IU per Capsule",
+      "Prescription": "Not Required (Supplement)",
+      "Batch Expiry": "Jan 2028"
+    }
+  },
+  {
+    "id": "prod-med-05",
+    "industry": "medical",
+    "title": "GlucoCheck Instant Blood Glucose Kit",
+    "brand": "CareTech",
+    "category": "Devices",
+    "price": 1249,
+    "originalPrice": 1699,
+    "rating": 4.8,
+    "reviewsCount": 197,
+    "inStock": true,
+    "badge": "5-Sec Result",
+    "rxRequired": false,
+    "saltComposition": "Meter + 50 Test Strips + Lancing Pen",
+    "expiryDate": "Strips: Nov 2027",
+    "image": "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Complete diabetes monitoring kit delivering ISO-compliant blood sugar readings in 5 seconds using just a tiny 0.5µL blood drop.",
+    "variants": {
+      "sizes": ["Kit + 25 Strips", "Kit + 50 Strips", "Kit + 100 Strips"]
+    },
+    "specs": {
+      "Sample Size": "0.5 µL Tiny Drop",
+      "Test Time": "5 Seconds",
+      "Warranty": "Lifetime Meter Warranty"
+    }
+  },
+  {
+    "id": "prod-med-06",
+    "industry": "medical",
+    "title": "Omega-3 Triple Strength Fish Oil (Burp-Free)",
+    "brand": "NutraVeda",
+    "category": "Supplements",
+    "price": 749,
+    "originalPrice": 999,
+    "rating": 4.8,
+    "reviewsCount": 265,
+    "inStock": true,
+    "badge": "IFOS Tested",
+    "rxRequired": false,
+    "saltComposition": "EPA 540mg + DHA 360mg per Softgel",
+    "expiryDate": "May 2028",
+    "image": "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Molecularly distilled deep-sea omega-3 enteric-coated softgels supporting cardiovascular, brain, and joint health with zero fishy aftertaste.",
+    "variants": {
+      "sizes": ["60 Softgels", "120 Softgels"]
+    },
+    "specs": {
+      "Purity": "Heavy-Metal Free IFOS 5-Star",
+      "Dosage": "1–2 Softgels Daily",
+      "Batch Expiry": "May 2028"
+    }
+  },
+  {
+    "id": "prod-med-07",
+    "industry": "medical",
+    "title": "Comprehensive Home First-Aid Trauma Kit",
+    "brand": "SafeGuard Med",
+    "category": "First Aid",
+    "price": 899,
+    "originalPrice": 1199,
+    "rating": 4.9,
+    "reviewsCount": 162,
+    "inStock": true,
+    "badge": "110 Pieces",
+    "rxRequired": false,
+    "saltComposition": "Antiseptic, Sterile Gauze, Burn Gel & Bandages",
+    "expiryDate": "Mar 2029",
+    "image": "https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1603398938378-e54eab446dde?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Weather-resistant compact EVA case stocked with 110 hospital-grade essentials for home, office, car travel, and outdoor hikes.",
+    "variants": {
+      "sizes": ["Travel (65 pcs)", "Home Pro (110 pcs)"]
+    },
+    "specs": {
+      "Case": "Water-Resistant EVA Hard Shell",
+      "Contents": "Sterile Swabs, Shears, Burn Pads, Crepe",
+      "Compliance": "ISO 13485 Certified"
+    }
+  },
+  {
+    "id": "prod-med-08",
+    "industry": "medical",
+    "title": "CardioStat Atorvastatin 10mg Tablets",
+    "brand": "HealPharma",
+    "category": "OTC & Relief",
+    "price": 135,
+    "originalPrice": 170,
+    "rating": 4.8,
+    "reviewsCount": 94,
+    "inStock": true,
+    "badge": "Rx Required",
+    "rxRequired": true,
+    "saltComposition": "Atorvastatin IP 10 mg",
+    "expiryDate": "Sep 2028",
+    "image": "https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Monthly lipid-management prescription medicine with auto-refill support. Upload a valid physician prescription to complete dispatch.",
+    "variants": {
+      "sizes": ["Strip of 15", "Monthly (30 Tabs)"]
+    },
+    "specs": {
+      "Salt Composition": "Atorvastatin Calcium 10 mg",
+      "Prescription": "Mandatory (Schedule H)",
+      "Auto-Refill": "Eligible for 30-Day Reminder"
+    }
+  },
+
+  {
+    "id": "prod-jwl-01",
+    "industry": "jewelry",
+    "title": "Celeste Solitaire Diamond Engagement Ring",
+    "brand": "Lumière",
+    "category": "Rings",
+    "price": 48900,
+    "originalPrice": 56000,
+    "rating": 4.9,
+    "reviewsCount": 86,
+    "inStock": true,
+    "badge": "GIA Certified",
+    "purityLabel": "18K Gold · 0.65 ct VVS1",
+    "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cathedral-set round brilliant lab-verified VVS1 diamond cradled by four sculpted prongs in hallmarked 18K solid gold for maximal light fire.",
+    "variants": {
+      "colors": [
+        { "name": "18K Yellow Gold", "hex": "#D4AF37" },
+        { "name": "18K Rose Gold", "hex": "#C88A7C" },
+        { "name": "Platinum 950", "hex": "#CBD5E1" }
+      ],
+      "sizes": ["Size 10", "Size 12", "Size 14", "Size 16"]
+    },
+    "specs": {
+      "Metal Purity": "BIS 750 (18K) Hallmarked",
+      "Center Stone": "0.65 ct · E Color · VVS1",
+      "Certificate": "GIA / IGI Laser Inscribed",
+      "Packaging": "Illuminated Velvet Ring Box"
+    }
+  },
+  {
+    "id": "prod-jwl-02",
+    "industry": "jewelry",
+    "title": "Aurelia Freshwater Pearl Pendant Necklace",
+    "brand": "Maison Or",
+    "category": "Necklaces",
+    "price": 12499,
+    "originalPrice": 15999,
+    "rating": 4.8,
+    "reviewsCount": 124,
+    "inStock": true,
+    "badge": "Bestseller",
+    "purityLabel": "18K Vermeil · AAA Pearl",
+    "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Luminous drop-shaped AAA South Sea pearl suspended from a delicate diamond-cut cable chain with adjustable 16\"–18\" extender clasp.",
+    "variants": {
+      "colors": [
+        { "name": "18K Gold", "hex": "#D4AF37" },
+        { "name": "925 Silver", "hex": "#E2E8F0" }
+      ],
+      "sizes": ["16 in", "18 in", "20 in"]
+    },
+    "specs": {
+      "Pearl Grade": "AAA Natural Luster (10mm)",
+      "Metal": "BIS Hallmarked Gold Vermeil",
+      "Weight": "4.2 g Net"
+    }
+  },
+  {
+    "id": "prod-jwl-03",
+    "industry": "jewelry",
+    "title": "Sculpted Gold Huggie Hoop Earrings",
+    "brand": "Lumière",
+    "category": "Earrings",
+    "price": 18500,
+    "originalPrice": 21900,
+    "rating": 4.9,
+    "reviewsCount": 153,
+    "inStock": true,
+    "badge": "BIS 916",
+    "purityLabel": "22K Solid Gold · 3.1 g",
+    "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Everyday architectural dome huggies finished with a seamless click-hinge closure and mirror-buffed 22K gold luster.",
+    "variants": {
+      "colors": [
+        { "name": "22K Yellow Gold", "hex": "#C99A2E" },
+        { "name": "18K Rose Gold", "hex": "#C88A7C" }
+      ],
+      "sizes": ["12mm", "16mm"]
+    },
+    "specs": {
+      "Purity": "BIS 916 (22K) Hallmarked",
+      "Gross Weight": "3.1 Grams (Pair)",
+      "Clasp": "Seamless Click Hinge"
+    }
+  },
+  {
+    "id": "prod-jwl-04",
+    "industry": "jewelry",
+    "title": "Chronos Automatic Sapphire Dress Watch",
+    "brand": "Helvetia",
+    "category": "Watches",
+    "price": 34999,
+    "originalPrice": 42000,
+    "rating": 4.9,
+    "reviewsCount": 71,
+    "inStock": true,
+    "badge": "Swiss Movement",
+    "purityLabel": "Automatic · Sapphire Glass",
+    "image": "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Ultra-slim 40mm stainless-steel case powered by a 42-hour self-winding mechanical movement protected beneath anti-reflective sapphire crystal.",
+    "variants": {
+      "colors": [
+        { "name": "Noir Dial / Steel", "hex": "#1E293B" },
+        { "name": "Champagne / Gold", "hex": "#B89341" }
+      ],
+      "sizes": ["38mm", "40mm"]
+    },
+    "specs": {
+      "Movement": "21-Jewel Automatic Mechanical",
+      "Crystal": "Scratch-Proof Sapphire",
+      "Water Rating": "50m / 5 ATM",
+      "Warranty": "3-Year International"
+    }
+  },
+  {
+    "id": "prod-jwl-05",
+    "industry": "jewelry",
+    "title": "Layered Herringbone Chain Collar",
+    "brand": "Maison Or",
+    "category": "Necklaces",
+    "price": 8499,
+    "originalPrice": 10999,
+    "rating": 4.7,
+    "reviewsCount": 98,
+    "inStock": true,
+    "purityLabel": "925 Silver · 18K Plated",
+    "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Fluid liquid-gold flat herringbone chain designed to drape smoothly along the collarbone solo or paired with pendant drops.",
+    "variants": {
+      "colors": [
+        { "name": "Gold Vermeil", "hex": "#D4AF37" },
+        { "name": "Sterling Silver", "hex": "#CBD5E1" }
+      ],
+      "sizes": ["16 in", "18 in"]
+    },
+    "specs": {
+      "Base Metal": "Recycled 925 Sterling Silver",
+      "Width": "4.2 mm Flat Weave",
+      "Finish": "Anti-Tarnish E-Coat"
+    }
+  },
+  {
+    "id": "prod-jwl-06",
+    "industry": "jewelry",
+    "title": "Emerald-Cut Cocktail Signet Ring",
+    "brand": "Lumière",
+    "category": "Rings",
+    "price": 27500,
+    "originalPrice": 32900,
+    "rating": 4.8,
+    "reviewsCount": 62,
+    "inStock": true,
+    "badge": "Limited Edit",
+    "purityLabel": "18K Gold · Natural Emerald",
+    "image": "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1603561591411-07134e71a2a9?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Deep forest-green Zambian emerald bezel-set into a sleek brushed-gold tapered band for understated modern heirloom style.",
+    "variants": {
+      "colors": [
+        { "name": "18K Gold", "hex": "#D4AF37" },
+        { "name": "18K White Gold", "hex": "#E2E8F0" }
+      ],
+      "sizes": ["Size 12", "Size 14", "Size 16"]
+    },
+    "specs": {
+      "Gemstone": "1.2 ct Natural Zambian Emerald",
+      "Hallmark": "BIS 750 Certified",
+      "Finish": "Satin Brushed Gold"
+    }
+  },
+  {
+    "id": "prod-jwl-07",
+    "industry": "jewelry",
+    "title": "Pavé Diamond Tear-Drop Studs",
+    "brand": "Maison Or",
+    "category": "Earrings",
+    "price": 22400,
+    "originalPrice": 26500,
+    "rating": 4.9,
+    "reviewsCount": 109,
+    "inStock": true,
+    "purityLabel": "18K Gold · 0.40 ct TW",
+    "image": "https://images.unsplash.com/photo-1589128777073-263566ae5e4d?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1589128777073-263566ae5e4d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Delicate micro-pavé diamond clusters arranged inside contoured pear silhouettes with secure screw-back gold posts.",
+    "variants": {
+      "colors": [
+        { "name": "White Gold", "hex": "#CBD5E1" },
+        { "name": "Rose Gold", "hex": "#C88A7C" }
+      ],
+      "sizes": ["Standard"]
+    },
+    "specs": {
+      "Diamonds": "0.40 ct Total Weight (VS1)",
+      "Back Post": "Threaded Screw Security",
+      "Certificate": "IGI Included"
+    }
+  },
+  {
+    "id": "prod-jwl-08",
+    "industry": "jewelry",
+    "title": "Heritage Chrono Rose-Gold Mesh Watch",
+    "brand": "Helvetia",
+    "category": "Watches",
+    "price": 19999,
+    "originalPrice": 24500,
+    "rating": 4.7,
+    "reviewsCount": 88,
+    "inStock": false,
+    "badge": "Restocking",
+    "purityLabel": "Quartz · Milanese Mesh",
+    "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Minimalist sunburst ivory dial with Roman baton markers paired with a silky quick-release rose-gold Milanese steel strap.",
+    "variants": {
+      "colors": [
+        { "name": "Rose Gold", "hex": "#C88A7C" },
+        { "name": "Brushed Silver", "hex": "#94A3B8" }
+      ],
+      "sizes": ["34mm", "38mm"]
+    },
+    "specs": {
+      "Case Thickness": "6.8 mm Ultra-Slim",
+      "Strap": "Interchangeable Milanese Mesh",
+      "Warranty": "2-Year Official"
+    }
+  },
+
+  {
+    "id": "prod-frn-01",
+    "industry": "furniture",
+    "title": "Oslo 3-Seater Bouclé Lounge Sofa",
+    "brand": "Forma Living",
+    "category": "Living",
+    "price": 46900,
+    "originalPrice": 58900,
+    "rating": 4.9,
+    "reviewsCount": 114,
+    "inStock": true,
+    "badge": "White-Glove Delivery",
+    "dimensions": "218 × 92 × 78 cm",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Deep architectural silhouette upholstered in stain-resistant textured bouclé over kiln-dried solid teak framing and high-resilience pocket foam.",
+    "variants": {
+      "colors": [
+        { "name": "Forest Sage", "hex": "#4D6B53" },
+        { "name": "Oat Cream", "hex": "#E6DED2" },
+        { "name": "Charcoal", "hex": "#27272A" }
+      ],
+      "sizes": ["2-Seater", "3-Seater", "L-Sectional"]
+    },
+    "specs": {
+      "Dimensions": "218 W × 92 D × 78 H cm",
+      "Frame": "Kiln-Dried Solid Teak",
+      "Assembly": "Free In-Room Setup",
+      "Warranty": "10-Year Structural Warranty"
+    }
+  },
+  {
+    "id": "prod-frn-02",
+    "industry": "furniture",
+    "title": "Koto Solid Oak 6-Seater Dining Table",
+    "brand": "Nordic Craft",
+    "category": "Dining",
+    "price": 38900,
+    "originalPrice": 47500,
+    "rating": 4.8,
+    "reviewsCount": 79,
+    "inStock": true,
+    "badge": "Solid Oak",
+    "dimensions": "180 × 90 × 75 cm",
+    "image": "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Chamfered solid white oak tabletop finished in zero-VOC matte oil wax resting on sculptural splayed timber legs for generous knee room.",
+    "variants": {
+      "colors": [
+        { "name": "Natural Oak", "hex": "#C8A47E" },
+        { "name": "Smoked Walnut", "hex": "#5C4033" }
+      ],
+      "sizes": ["4-Seater (140cm)", "6-Seater (180cm)", "8-Seater (220cm)"]
+    },
+    "specs": {
+      "Dimensions": "180 L × 90 W × 75 H cm",
+      "Timber": "FSC Certified White Oak",
+      "Finish": "Spill-Resistant Oil Wax"
+    }
+  },
+  {
+    "id": "prod-frn-03",
+    "industry": "furniture",
+    "title": "Cloud Platform King Bed Frame (Upholstered)",
+    "brand": "Forma Living",
+    "category": "Bedroom",
+    "price": 41500,
+    "originalPrice": 52000,
+    "rating": 4.9,
+    "reviewsCount": 95,
+    "inStock": true,
+    "badge": "Free Assembly",
+    "dimensions": "214 × 192 × 106 cm",
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Low-profile floating platform bed with plush channel-tufted linen headboard and whisper-quiet slatted birch orthopedic deck.",
+    "variants": {
+      "colors": [
+        { "name": "Warm Pebble", "hex": "#B7AFA4" },
+        { "name": "Linen Ivory", "hex": "#EBE4D8" }
+      ],
+      "sizes": ["Queen (60×78\")", "King (72×78\")"]
+    },
+    "specs": {
+      "Dimensions": "214 L × 192 W × 106 H cm",
+      "Slats": "Solid Bentwood Birch",
+      "Warranty": "10 Years"
+    }
+  },
+  {
+    "id": "prod-frn-04",
+    "industry": "furniture",
+    "title": "Architect Walnut Solid Wood Study Desk",
+    "brand": "Studio Loft",
+    "category": "Workspace",
+    "price": 22900,
+    "originalPrice": 28500,
+    "rating": 4.8,
+    "reviewsCount": 136,
+    "inStock": true,
+    "badge": "Cable Tray Built-In",
+    "dimensions": "140 × 70 × 75 cm",
+    "image": "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Refined creative desk uniting warm walnut veneer top with concealed steel cable trough, dual soft-close drawers, and matte powder-coated frame.",
+    "variants": {
+      "colors": [
+        { "name": "Walnut / Matte Black", "hex": "#5C4033" },
+        { "name": "Oak / White", "hex": "#D4B996" }
+      ],
+      "sizes": ["120 cm", "140 cm", "160 cm"]
+    },
+    "specs": {
+      "Dimensions": "140 W × 70 D × 75 H cm",
+      "Load Rating": "95 kg Static Load",
+      "Features": "Hidden Power Grommet"
+    }
+  },
+  {
+    "id": "prod-frn-05",
+    "industry": "furniture",
+    "title": "Cane & Solid Teak Lounge Accent Chair",
+    "brand": "Nordic Craft",
+    "category": "Living",
+    "price": 16499,
+    "originalPrice": 21000,
+    "rating": 4.8,
+    "reviewsCount": 102,
+    "inStock": true,
+    "badge": "Handwoven Rattan",
+    "dimensions": "68 × 74 × 76 cm",
+    "image": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Iconic mid-century lounge silhouette marrying airy hand-woven natural cane webbing with mortise-and-tenon teak joinery.",
+    "variants": {
+      "colors": [
+        { "name": "Natural Teak", "hex": "#A67C52" },
+        { "name": "Espresso Stain", "hex": "#3B2F2F" }
+      ],
+      "sizes": ["Standard Chair"]
+    },
+    "specs": {
+      "Dimensions": "68 W × 74 D × 76 H cm",
+      "Seat Height": "40 cm Relaxed Pitch",
+      "Assembly": "Ships Pre-Assembled"
+    }
+  },
+  {
+    "id": "prod-frn-06",
+    "industry": "furniture",
+    "title": "Fluted Oak Two-Drawer Nightstand",
+    "brand": "Forma Living",
+    "category": "Bedroom",
+    "price": 9499,
+    "originalPrice": 12499,
+    "rating": 4.7,
+    "reviewsCount": 68,
+    "inStock": true,
+    "dimensions": "52 × 42 × 54 cm",
+    "image": "https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Tactile tambour-fluted drawer fronts glide quietly on brass-accented soft-close channels to keep bedside essentials neatly stowed.",
+    "variants": {
+      "colors": [
+        { "name": "Honey Oak", "hex": "#C8A47E" },
+        { "name": "Ash Walnut", "hex": "#4E3A2D" }
+      ],
+      "sizes": ["Single", "Pair (Set of 2)"]
+    },
+    "specs": {
+      "Dimensions": "52 W × 42 D × 54 H cm",
+      "Runners": "German Soft-Close Hardware",
+      "Warranty": "5 Years"
+    }
+  },
+  {
+    "id": "prod-frn-07",
+    "industry": "furniture",
+    "title": "ErgoFlex Mesh High-Back Task Chair",
+    "brand": "Studio Loft",
+    "category": "Workspace",
+    "price": 14999,
+    "originalPrice": 19999,
+    "rating": 4.9,
+    "reviewsCount": 182,
+    "inStock": true,
+    "badge": "Best Seller",
+    "dimensions": "66 × 64 × 122 cm",
+    "image": "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Breathable Korean elastomeric mesh engineered with 4D armrests, adaptive lumbar cradle, and 135° synchro-tilt tension lock for 8+ hour focus.",
+    "variants": {
+      "colors": [
+        { "name": "Graphite Black", "hex": "#18181B" },
+        { "name": "Cloud Grey", "hex": "#94A3B8" }
+      ],
+      "sizes": ["Standard", "With Headrest"]
+    },
+    "specs": {
+      "Dimensions": "66 W × 64 D × 114–124 H cm",
+      "Capacity": "135 kg BIFMA Tested",
+      "Warranty": "5 Years Full"
+    }
+  },
+  {
+    "id": "prod-frn-08",
+    "industry": "furniture",
+    "title": "Sculpted Travertine Dining Side Chairs (Set of 2)",
+    "brand": "Nordic Craft",
+    "category": "Dining",
+    "price": 13999,
+    "originalPrice": 17500,
+    "rating": 4.7,
+    "reviewsCount": 54,
+    "inStock": false,
+    "badge": "Made to Order",
+    "dimensions": "54 × 52 × 79 cm",
+    "image": "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Curved steam-bent ash backrests paired with linen performance seat pads shaped to hug your posture during long dinner conversations.",
+    "variants": {
+      "colors": [
+        { "name": "Natural Ash", "hex": "#D8C6AC" },
+        { "name": "Obsidian Oak", "hex": "#27272A" }
+      ],
+      "sizes": ["Pair (2 Chairs)", "Set of 4"]
+    },
+    "specs": {
+      "Dimensions": "54 W × 52 D × 79 H cm",
+      "Upholstery": "Stain-Guard Linen Blend",
+      "Lead Time": "10–14 Business Days"
+    }
+  }
+]

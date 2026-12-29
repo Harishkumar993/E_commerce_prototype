@@ -1,0 +1,1465 @@
+[
+  {
+    "id": "prod-fashion-01",
+    "industry": "fashion",
+    "title": "Minimalist Organic Cotton Oversized Tee",
+    "brand": "Studio Basics",
+    "category": "Apparel",
+    "price": 1299,
+    "originalPrice": 1799,
+    "rating": 4.8,
+    "reviewsCount": 142,
+    "inStock": true,
+    "badge": "Bestseller",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Cut from heavyweight 240 GSM combed organic cotton with a softly brushed hand-feel, dropped shoulders, and double-needle hems that hold structure wash after wash.",
+    "variants": {
+      "colors": [
+        { "name": "Midnight Slate", "hex": "#1E293B" },
+        { "name": "Off-White", "hex": "#F8FAFC" },
+        { "name": "Olive Moss", "hex": "#4D7C0F" }
+      ],
+      "sizes": ["S", "M", "L", "XL"]
+    },
+    "specs": {
+      "Material": "100% Combed Organic Cotton (240 GSM)",
+      "Fit": "Relaxed Drop-Shoulder",
+      "Care": "Machine Wash Cold",
+      "Origin": "Tiruppur, India"
+    }
+  },
+  {
+    "id": "prod-fashion-02",
+    "industry": "fashion",
+    "title": "Relaxed Belgian Linen Overshirt",
+    "brand": "Kora Atelier",
+    "category": "Outerwear",
+    "price": 3299,
+    "originalPrice": 4499,
+    "rating": 4.9,
+    "reviewsCount": 88,
+    "inStock": true,
+    "badge": "New Arrival",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Garment-washed European flax linen overshirt with corozo nut buttons and dual chest patch pockets. Works effortlessly solo or layered over tees.",
+    "variants": {
+      "colors": [
+        { "name": "Sandstone", "hex": "#C8B8A2" },
+        { "name": "Espresso", "hex": "#3B2F2F" },
+        { "name": "Terracotta", "hex": "#A8522E" }
+      ],
+      "sizes": ["S", "M", "L", "XL"]
+    },
+    "specs": {
+      "Material": "100% European Flax Linen (185 GSM)",
+      "Fit": "Boxy Layered Fit",
+      "Buttons": "Natural Corozo Nut",
+      "Care": "Gentle Cold Wash"
+    }
+  },
+  {
+    "id": "prod-fashion-03",
+    "industry": "fashion",
+    "title": "Pleated Tapered Linen Trousers",
+    "brand": "Studio Basics",
+    "category": "Bottomwear",
+    "price": 2499,
+    "originalPrice": 3299,
+    "rating": 4.7,
+    "reviewsCount": 114,
+    "inStock": true,
+    "badge": "Trending",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Single-pleated tailored trousers crafted with breathable cotton-linen twill and a concealed internal drawstring for polished all-day comfort.",
+    "variants": {
+      "colors": [
+        { "name": "Warm Oat", "hex": "#DDD0BC" },
+        { "name": "Charcoal", "hex": "#27272A" },
+        { "name": "Sage", "hex": "#6B7B68" }
+      ],
+      "sizes": ["28", "30", "32", "34", "36"]
+    },
+    "specs": {
+      "Material": "55% Linen, 45% Organic Cotton",
+      "Rise": "Mid-High Rise, Tapered Ankle",
+      "Closure": "Zip Fly + Internal Drawcord"
+    }
+  },
+  {
+    "id": "prod-fashion-04",
+    "industry": "fashion",
+    "title": "Tailored Double-Breasted Wool Blazer",
+    "brand": "Maison Vernier",
+    "category": "Outerwear",
+    "price": 5999,
+    "originalPrice": 7999,
+    "rating": 4.9,
+    "reviewsCount": 63,
+    "inStock": true,
+    "badge": "Limited",
+    "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Softly canvassed merino wool-blend blazer with breathable Bemberg lining and hand-finished peak lapels designed for day-to-evening versatility.",
+    "variants": {
+      "colors": [
+        { "name": "Camel", "hex": "#B88B58" },
+        { "name": "Ink Black", "hex": "#18181B" }
+      ],
+      "sizes": ["S", "M", "L", "XL"]
+    },
+    "specs": {
+      "Material": "68% Merino Wool, 32% Recycled Poly",
+      "Lining": "Breathable Cupro Bemberg",
+      "Care": "Dry Clean Only"
+    }
+  },
+  {
+    "id": "prod-fashion-05",
+    "industry": "fashion",
+    "title": "Merino Ribbed Crewneck Knit Sweater",
+    "brand": "Kora Atelier",
+    "category": "Apparel",
+    "price": 2899,
+    "originalPrice": 3699,
+    "rating": 4.8,
+    "reviewsCount": 97,
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Ultra-soft fine-gauge merino knit that regulates temperature naturally without bulk. Features fully-fashioned saddle shoulders.",
+    "variants": {
+      "colors": [
+        { "name": "Ivory Cream", "hex": "#F5EFE6" },
+        { "name": "Burnt Sienna", "hex": "#9A4A2E" },
+        { "name": "Forest Pine", "hex": "#2D4739" }
+      ],
+      "sizes": ["XS", "S", "M", "L", "XL"]
+    },
+    "specs": {
+      "Material": "100% Extra-Fine Merino Wool",
+      "Gauge": "12-Gauge Fisherman Rib",
+      "Care": "Cold Hand Wash Flat Dry"
+    }
+  },
+  {
+    "id": "prod-fashion-06",
+    "industry": "fashion",
+    "title": "Full-Grain Woven Leather Everyday Tote",
+    "brand": "Maison Vernier",
+    "category": "Accessories",
+    "price": 3899,
+    "originalPrice": 4999,
+    "rating": 4.9,
+    "reviewsCount": 176,
+    "inStock": true,
+    "badge": "Bestseller",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Vegetable-tanned leather tote spacious enough for a 15-inch laptop, finished with magnetic brass closure and interior zip pouch.",
+    "variants": {
+      "colors": [
+        { "name": "Cognac Tan", "hex": "#9A5B32" },
+        { "name": "Obsidian", "hex": "#1C1917" }
+      ],
+      "sizes": ["One Size"]
+    },
+    "specs": {
+      "Material": "100% Vegetable-Tanned Full-Grain Leather",
+      "Dimensions": "38 × 30 × 13 cm (Fits 15\" Laptop)",
+      "Origin": "Handcrafted in Jaipur"
+    }
+  },
+  {
+    "id": "prod-fashion-07",
+    "industry": "fashion",
+    "title": "Selvedge Raw Indigo Straight Denim",
+    "brand": "Kora Atelier",
+    "category": "Bottomwear",
+    "price": 3499,
+    "originalPrice": 4299,
+    "rating": 4.6,
+    "reviewsCount": 79,
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "13.5 oz shuttle-loom selvedge denim dyed in natural indigo that molds uniquely to your wear pattern over time.",
+    "variants": {
+      "colors": [
+        { "name": "Deep Indigo", "hex": "#1E3A5F" },
+        { "name": "Washed Slate", "hex": "#64748B" }
+      ],
+      "sizes": ["28", "30", "32", "34", "36"]
+    },
+    "specs": {
+      "Weight": "13.5 oz Selvedge Cotton Denim",
+      "Fit": "Classic Straight Leg",
+      "Hardware": "Brushed Copper Rivets"
+    }
+  },
+  {
+    "id": "prod-fashion-08",
+    "industry": "fashion",
+    "title": "Polarized Acetate Frame Sunglasses",
+    "brand": "Solstice Eyewear",
+    "category": "Accessories",
+    "price": 1899,
+    "originalPrice": 2499,
+    "rating": 4.5,
+    "reviewsCount": 52,
+    "inStock": false,
+    "badge": "Restocking",
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Hand-polished Italian bio-acetate frames paired with UV400 polarized CR-39 lenses and 5-barrel steel hinges.",
+    "variants": {
+      "colors": [
+        { "name": "Tortoise Shell", "hex": "#6D4427" },
+        { "name": "Matte Jet", "hex": "#1F2937" }
+      ],
+      "sizes": ["Standard Fit"]
+    },
+    "specs": {
+      "Frame": "Mazzucchelli Bio-Acetate",
+      "Lens": "UV400 Polarized CR-39",
+      "Includes": "Leather Case & Microfiber Cloth"
+    }
+  },
+  {
+    "id": "prod-fashion-09",
+    "industry": "fashion",
+    "title": "Supima Cotton Mandarin Collar Shirt",
+    "brand": "Studio Basics",
+    "category": "Apparel",
+    "price": 2199,
+    "originalPrice": 2799,
+    "rating": 4.8,
+    "reviewsCount": 131,
+    "inStock": true,
+    "badge": "Editor's Pick",
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Tailored long-staple Supima poplin shirt with a crisp band collar, mother-of-pearl buttons, and breathable curved hem.",
+    "variants": {
+      "colors": [
+        { "name": "Cloud White", "hex": "#F8FAFC" },
+        { "name": "Clay Rose", "hex": "#C48A78" },
+        { "name": "Navy Ink", "hex": "#1E293B" }
+      ],
+      "sizes": ["S", "M", "L", "XL"]
+    },
+    "specs": {
+      "Material": "100% Supima Cotton Poplin",
+      "Fit": "Tailored Regular",
+      "Buttons": "Genuine Mother-of-Pearl"
+    }
+  },
+  {
+    "id": "prod-fashion-10",
+    "industry": "fashion",
+    "title": "Draped Silk-Modal Slip Midi Dress",
+    "brand": "Maison Vernier",
+    "category": "Apparel",
+    "price": 4299,
+    "originalPrice": 5499,
+    "rating": 4.9,
+    "reviewsCount": 84,
+    "inStock": true,
+    "badge": "New Drop",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Bias-cut silk-modal midi dress featuring adjustable delicate straps and a luminous matte sheen tailored for evening occasions.",
+    "variants": {
+      "colors": [
+        { "name": "Champagne", "hex": "#E3D2BE" },
+        { "name": "Obsidian", "hex": "#18181B" },
+        { "name": "Rust", "hex": "#9A4A2E" }
+      ],
+      "sizes": ["XS", "S", "M", "L"]
+    },
+    "specs": {
+      "Material": "60% Mulberry Silk, 40% Tencel Modal",
+      "Cut": "Bias-Cut Fluid Drape",
+      "Care": "Dry Clean Recommended"
+    }
+  },
+  {
+    "id": "prod-fashion-11",
+    "industry": "fashion",
+    "title": "Belted Gabardine Long Trench Coat",
+    "brand": "Maison Vernier",
+    "category": "Outerwear",
+    "price": 7499,
+    "originalPrice": 9999,
+    "rating": 4.9,
+    "reviewsCount": 57,
+    "inStock": true,
+    "badge": "Signature",
+    "image": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Water-repellent cotton gabardine trench coat featuring raglan sleeves, storm flap, horn buttons, and removable waist tie.",
+    "variants": {
+      "colors": [
+        { "name": "Classic Khaki", "hex": "#B5A284" },
+        { "name": "Stone Grey", "hex": "#71717A" }
+      ],
+      "sizes": ["S", "M", "L", "XL"]
+    },
+    "specs": {
+      "Material": "Water-Repellent Cotton Gabardine",
+      "Length": "Below-Knee (118 cm)",
+      "Weather": "Light Rain Resistant"
+    }
+  },
+  {
+    "id": "prod-fashion-12",
+    "industry": "fashion",
+    "title": "Suede Bomber Flight Jacket",
+    "brand": "Kora Atelier",
+    "category": "Outerwear",
+    "price": 6899,
+    "originalPrice": 8499,
+    "rating": 4.7,
+    "reviewsCount": 46,
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Supple faux-suede bomber with YKK brushed metal zipper, ribbed merino-blend trims, and twin welt pockets.",
+    "variants": {
+      "colors": [
+        { "name": "Tobacco Brown", "hex": "#6F4E37" },
+        { "name": "Charcoal", "hex": "#27272A" }
+      ],
+      "sizes": ["S", "M", "L", "XL"]
+    },
+    "specs": {
+      "Shell": "Micro-Brushed Vegan Suede",
+      "Zipper": "YKK Excella Two-Way Metal",
+      "Lining": "Satin Twill Interior"
+    }
+  },
+  {
+    "id": "prod-fashion-13",
+    "industry": "fashion",
+    "title": "Wide-Leg Cotton Twill Utility Pants",
+    "brand": "Studio Basics",
+    "category": "Bottomwear",
+    "price": 2699,
+    "originalPrice": 3399,
+    "rating": 4.7,
+    "reviewsCount": 91,
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Structured 310 GSM organic cotton twill trousers cut with a relaxed straight-wide silhouette and deep reinforced pockets.",
+    "variants": {
+      "colors": [
+        { "name": "Olive Drab", "hex": "#556B2F" },
+        { "name": "Ecru Cream", "hex": "#F0E9DD" },
+        { "name": "Slate Black", "hex": "#1E293B" }
+      ],
+      "sizes": ["28", "30", "32", "34", "36"]
+    },
+    "specs": {
+      "Material": "100% Organic Cotton Twill (310 GSM)",
+      "Fit": "Wide-Leg Relaxed",
+      "Pockets": "4 Deep Reinforced Pockets"
+    }
+  },
+  {
+    "id": "prod-fashion-14",
+    "industry": "fashion",
+    "title": "Tailored Gurkha Pleated Chinos",
+    "brand": "Maison Vernier",
+    "category": "Bottomwear",
+    "price": 3199,
+    "originalPrice": 3999,
+    "rating": 4.8,
+    "reviewsCount": 68,
+    "inStock": true,
+    "badge": "Best Fit",
+    "image": "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Heritage-inspired high-waisted Gurkha chinos with double side-buckle adjusters and softly brushed stretch twill.",
+    "variants": {
+      "colors": [
+        { "name": "Warm Sand", "hex": "#C8B296" },
+        { "name": "Espresso", "hex": "#3B2F2F" }
+      ],
+      "sizes": ["28", "30", "32", "34", "36"]
+    },
+    "specs": {
+      "Material": "98% Combed Cotton, 2% Elastane",
+      "Waistband": "Extended Side-Buckle Gurkha",
+      "Fit": "High-Rise Tapered"
+    }
+  },
+  {
+    "id": "prod-fashion-15",
+    "industry": "fashion",
+    "title": "Hand-Braided Italian Leather Belt",
+    "brand": "Solstice Eyewear",
+    "category": "Accessories",
+    "price": 1599,
+    "originalPrice": 1999,
+    "rating": 4.8,
+    "reviewsCount": 119,
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1624222247344-550fb60583dc?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1624222247344-550fb60583dc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Full-grain vegetable-tanned leather belt with solid antique brass buckle designed for infinite waist micro-adjustment.",
+    "variants": {
+      "colors": [
+        { "name": "Saddle Tan", "hex": "#8B4513" },
+        { "name": "Noir", "hex": "#18181B" }
+      ],
+      "sizes": ["S/M (28-32)", "L/XL (34-38)"]
+    },
+    "specs": {
+      "Material": "Full-Grain Bridle Leather",
+      "Width": "32mm Versatile Dress/Casual",
+      "Buckle": "Solid Brushed Brass"
+    }
+  },
+  {
+    "id": "prod-fashion-16",
+    "industry": "fashion",
+    "title": "Cashmere-Blend Fringed Winter Scarf",
+    "brand": "Kora Atelier",
+    "category": "Accessories",
+    "price": 2299,
+    "originalPrice": 2999,
+    "rating": 4.9,
+    "reviewsCount": 73,
+    "inStock": true,
+    "badge": "Gift Edit",
+    "image": "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Generously proportioned scarf woven in a featherlight cashmere-merino blend with hand-twisted fringe ends.",
+    "variants": {
+      "colors": [
+        { "name": "Oatmeal", "hex": "#E2D7C5" },
+        { "name": "Terracotta", "hex": "#A8522E" },
+        { "name": "Charcoal", "hex": "#333333" }
+      ],
+      "sizes": ["200 × 65 cm"]
+    },
+    "specs": {
+      "Material": "30% Mongolian Cashmere, 70% Merino",
+      "Finish": "Hand-Twisted Fringe",
+      "Packaging": "Cotton Keepsake Dust Bag"
+    }
+  },
+  {
+    "id": "prod-tech-01",
+    "industry": "electronics",
+    "title": "ProSound ANC Wireless Over-Ear Headphones",
+    "brand": "AudioCore",
+    "category": "Audio",
+    "price": 6499,
+    "originalPrice": 8999,
+    "rating": 4.7,
+    "reviewsCount": 318,
+    "inStock": true,
+    "badge": "Top Rated",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Studio-grade wireless acoustics with hybrid 40dB active noise cancellation, adaptive transparency mode, and ultra-plush memory foam earcups.",
+    "highlights": ["40dB Active Noise Cancellation", "35-Hour Battery", "Multipoint Bluetooth 5.3"],
+    "variants": {
+      "colors": [
+        { "name": "Midnight Blue", "hex": "#1E3A8A" },
+        { "name": "Graphite", "hex": "#1F2937" },
+        { "name": "Silver Frost", "hex": "#CBD5E1" }
+      ],
+      "sizes": ["Standard"]
+    },
+    "specs": {
+      "Driver Size": "40mm Dynamic Titanium",
+      "Battery Life": "35 Hours (ANC On) / 50 Hours (ANC Off)",
+      "Warranty": "1 Year Manufacturer Warranty",
+      "Connectivity": "Bluetooth 5.3 + 3.5mm Aux + USB-C"
+    }
+  },
+  {
+    "id": "prod-tech-02",
+    "industry": "electronics",
+    "title": "ChronoPulse AMOLED Smartwatch Pro",
+    "brand": "Voltix Labs",
+    "category": "Wearables",
+    "price": 8999,
+    "originalPrice": 12499,
+    "rating": 4.8,
+    "reviewsCount": 241,
+    "inStock": true,
+    "badge": "Best Seller",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Bright 1.96\" LTPO AMOLED display housed in aerospace aluminum with dual-band GPS, continuous SpO2 monitoring, and 10-day battery endurance.",
+    "highlights": ["1.96\" LTPO AMOLED 1000nits", "10-Day Battery", "Dual-Band GPS + 5ATM"],
+    "variants": {
+      "colors": [
+        { "name": "Cobalt Black", "hex": "#0F172A" },
+        { "name": "Titanium Silver", "hex": "#94A3B8" }
+      ],
+      "sizes": ["42mm", "46mm"]
+    },
+    "specs": {
+      "Display": "1.96\" LTPO AMOLED (410 × 502)",
+      "Water Resistance": "5ATM / IP68",
+      "Warranty": "1 Year Official Warranty"
+    }
+  },
+  {
+    "id": "prod-tech-03",
+    "industry": "electronics",
+    "title": "UltraView 27\" 4K UHD IPS Creator Monitor",
+    "brand": "PixelForge",
+    "category": "Computing",
+    "price": 24999,
+    "originalPrice": 32999,
+    "rating": 4.9,
+    "reviewsCount": 164,
+    "inStock": true,
+    "badge": "Pro Pick",
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Factory-calibrated 99% DCI-P3 4K IPS display featuring single-cable 90W USB-C power delivery, HDR400 brightness, and height/pivot ergonomics.",
+    "highlights": ["99% DCI-P3 Color Accuracy", "90W USB-C Single Cable", "HDR400 + Ergonomic Stand"],
+    "variants": {
+      "colors": [
+        { "name": "Space Silver", "hex": "#CBD5E1" },
+        { "name": "Matte Graphite", "hex": "#334155" }
+      ],
+      "sizes": ["27-inch", "32-inch"]
+    },
+    "specs": {
+      "Resolution": "3840 × 2160 (4K UHD) IPS",
+      "Refresh Rate": "60Hz with Adaptive Sync",
+      "Warranty": "2 Year On-Site Warranty"
+    }
+  },
+  {
+    "id": "prod-tech-04",
+    "industry": "electronics",
+    "title": "AeroBuds Pro 3 True Wireless Earbuds",
+    "brand": "AudioCore",
+    "category": "Audio",
+    "price": 3499,
+    "originalPrice": 4999,
+    "rating": 4.6,
+    "reviewsCount": 422,
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Featherweight in-ear monitors with 6-mic AI call noise reduction, Qi wireless charging case, and 45ms low-latency gaming mode.",
+    "highlights": ["32-Hr Total Playback", "6-Mic AI ENC Calls", "Wireless Qi Case + IPX5"],
+    "variants": {
+      "colors": [
+        { "name": "Arctic White", "hex": "#F1F5F9" },
+        { "name": "Electric Blue", "hex": "#2563EB" }
+      ],
+      "sizes": ["Standard"]
+    },
+    "specs": {
+      "Drivers": "11mm Dual-Magnet Graphene",
+      "Codec": "LDAC / AAC / SBC",
+      "Warranty": "1 Year Manufacturer Warranty"
+    }
+  },
+  {
+    "id": "prod-tech-05",
+    "industry": "electronics",
+    "title": "VoltCharge 100W 3-Port GaN Fast Charger",
+    "brand": "Voltix Labs",
+    "category": "Power & GaN",
+    "price": 2799,
+    "originalPrice": 3999,
+    "rating": 4.8,
+    "reviewsCount": 205,
+    "inStock": true,
+    "badge": "Compact",
+    "image": "https://images.unsplash.com/photo-1609592806596-b43bada2f2d6?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1609592806596-b43bada2f2d6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Gallium Nitride III architecture delivers 100W across two USB-C and one USB-A port at 45% smaller footprint than standard laptop bricks.",
+    "highlights": ["100W PD 3.0 Fast Charge", "Charge Laptop + Phone", "GaN III Thermal Guard"],
+    "variants": {
+      "colors": [
+        { "name": "Carbon Black", "hex": "#18181B" },
+        { "name": "Ice White", "hex": "#F8FAFC" }
+      ],
+      "sizes": ["65W", "100W"]
+    },
+    "specs": {
+      "Ports": "2× USB-C (PD 3.0) + 1× USB-A (QC 4+)",
+      "Safety": "Over-voltage & Temp Protection",
+      "Warranty": "18 Months Replacement Warranty"
+    }
+  },
+  {
+    "id": "prod-tech-06",
+    "industry": "electronics",
+    "title": "MechKey K8 Wireless Mechanical Keyboard",
+    "brand": "PixelForge",
+    "category": "Computing",
+    "price": 5499,
+    "originalPrice": 6999,
+    "rating": 4.9,
+    "reviewsCount": 139,
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Hot-swappable 75% gasket-mount keyboard with tri-mode Bluetooth/2.4GHz/USB-C connectivity, PBT dye-sub keycaps, and rotary aluminum knob.",
+    "highlights": ["Hot-Swap Gasket Mount", "Tri-Mode Wireless", "4000mAh Battery"],
+    "variants": {
+      "colors": [
+        { "name": "Nordic Blue", "hex": "#1D4ED8" },
+        { "name": "Slate Grey", "hex": "#475569" }
+      ],
+      "sizes": ["Linear Red", "Tactile Brown"]
+    },
+    "specs": {
+      "Layout": "75% Compact (84 Keys + Knob)",
+      "Keycaps": "Double-Shot PBT",
+      "Warranty": "1 Year Warranty"
+    }
+  },
+  {
+    "id": "prod-tech-07",
+    "industry": "electronics",
+    "title": "HyperCell 20,000mAh 65W Power Bank",
+    "brand": "Voltix Labs",
+    "category": "Power & GaN",
+    "price": 3299,
+    "originalPrice": 4499,
+    "rating": 4.6,
+    "reviewsCount": 188,
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1625723044792-44de16ccb4e9?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1609592806596-b43bada2f2d6?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1625723044792-44de16ccb4e9?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Airline-safe 20,000mAh lithium-polymer reserve capable of fast-charging ultrabooks at 65W with real-time OLED wattage readout.",
+    "highlights": ["20,000mAh Airline Safe", "65W Laptop Output", "Digital Wattage Display"],
+    "variants": {
+      "colors": [{ "name": "Titanium Grey", "hex": "#475569" }],
+      "sizes": ["20,000mAh"]
+    },
+    "specs": {
+      "Capacity": "20,000mAh / 74Wh",
+      "Max Output": "65W USB-C PD",
+      "Warranty": "1 Year Warranty"
+    }
+  },
+  {
+    "id": "prod-tech-08",
+    "industry": "electronics",
+    "title": "PulseBand Titanium Fitness Tracker",
+    "brand": "Voltix Labs",
+    "category": "Wearables",
+    "price": 4199,
+    "originalPrice": 5499,
+    "rating": 4.5,
+    "reviewsCount": 94,
+    "inStock": false,
+    "badge": "Out of Stock",
+    "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Screen-free recovery strap monitoring HRV, deep sleep stages, strain index, and skin temperature with 14-day continuous battery life.",
+    "highlights": ["14-Day Battery Life", "HRV & Sleep Coaching", "Ultra-Light 22g Strap"],
+    "variants": {
+      "colors": [
+        { "name": "Stealth Black", "hex": "#0F172A" },
+        { "name": "Ocean Teal", "hex": "#0891B2" }
+      ],
+      "sizes": ["S/M", "M/L"]
+    },
+    "specs": {
+      "Sensors": "PPG Heart Rate, SpO2, Skin Temp",
+      "Waterproof": "50m Swim-Proof",
+      "Warranty": "1 Year Official Warranty"
+    }
+  },
+  {
+    "id": "prod-tech-09",
+    "industry": "electronics",
+    "title": "SonicBar 2.1 Dolby Atmos Desktop Speaker",
+    "brand": "AudioCore",
+    "category": "Audio",
+    "price": 7999,
+    "originalPrice": 10999,
+    "rating": 4.8,
+    "reviewsCount": 146,
+    "inStock": true,
+    "badge": "New Launch",
+    "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Compact 120W acoustic soundbar featuring optical, HDMI eARC, and lossless Bluetooth connectivity with punchy downward-firing woofer.",
+    "highlights": ["120W RMS Output", "HDMI eARC + Optical", "Dolby Digital Decoding"],
+    "variants": {
+      "colors": [{ "name": "Matte Black", "hex": "#0F172A" }],
+      "sizes": ["Standard"]
+    },
+    "specs": {
+      "Output Power": "120W Peak / 60W RMS",
+      "Inputs": "HDMI eARC, Optical, USB-C, BT 5.3",
+      "Warranty": "1 Year Official Warranty"
+    }
+  },
+  {
+    "id": "prod-tech-10",
+    "industry": "electronics",
+    "title": "StudioCast USB-C Condenser Podcast Mic",
+    "brand": "AudioCore",
+    "category": "Audio",
+    "price": 4799,
+    "originalPrice": 6299,
+    "rating": 4.9,
+    "reviewsCount": 173,
+    "inStock": true,
+    "badge": "Creator Pick",
+    "image": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "24-bit/96kHz cardioid condenser microphone with capacitive tap-to-mute ring, zero-latency headphone monitor, and weighted shock stand.",
+    "highlights": ["24-bit/96kHz Studio Audio", "Tap-to-Mute Ring", "Zero-Latency Monitor"],
+    "variants": {
+      "colors": [
+        { "name": "Stealth Black", "hex": "#18181B" },
+        { "name": "Cobalt Trim", "hex": "#1D4ED8" }
+      ],
+      "sizes": ["Desk Stand"]
+    },
+    "specs": {
+      "Polar Pattern": "Cardioid Condenser",
+      "Sample Rate": "24-bit / 96kHz",
+      "Warranty": "2 Year Warranty"
+    }
+  },
+  {
+    "id": "prod-tech-11",
+    "industry": "electronics",
+    "title": "SmartRing Gen 2 Titanium Health Ring",
+    "brand": "Voltix Labs",
+    "category": "Wearables",
+    "price": 14999,
+    "originalPrice": 18999,
+    "rating": 4.8,
+    "reviewsCount": 82,
+    "inStock": true,
+    "badge": "Flagship",
+    "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Subtle 2.9g aerospace titanium smart ring tracking sleep architecture, HRV, stress balance, and resting heart rate with zero subscription fee.",
+    "highlights": ["2.9g Grade-5 Titanium", "7-Day Battery Life", "No Monthly Subscription"],
+    "variants": {
+      "colors": [
+        { "name": "Brushed Titanium", "hex": "#94A3B8" },
+        { "name": "Matte Black", "hex": "#0F172A" }
+      ],
+      "sizes": ["Size 8", "Size 9", "Size 10", "Size 11"]
+    },
+    "specs": {
+      "Material": "Grade-5 Titanium + PVD Coat",
+      "Waterproof": "100m / 10ATM",
+      "Warranty": "1 Year Replacement Warranty"
+    }
+  },
+  {
+    "id": "prod-tech-12",
+    "industry": "electronics",
+    "title": "VisionGlass AR Smart Display Glasses",
+    "brand": "PixelForge",
+    "category": "Wearables",
+    "price": 28999,
+    "originalPrice": 35999,
+    "rating": 4.7,
+    "reviewsCount": 61,
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Ultra-light 72g Micro-OLED glasses projecting a crisp virtual 130-inch 120Hz monitor from any USB-C DisplayPort laptop, phone, or handheld.",
+    "highlights": ["130\" Virtual 120Hz OLED", "72g Everyday Comfort", "Plug-and-Play USB-C"],
+    "variants": {
+      "colors": [{ "name": "Obsidian", "hex": "#0B1220" }],
+      "sizes": ["Standard"]
+    },
+    "specs": {
+      "Panel": "Dual Sony Micro-OLED 1080p",
+      "Brightness": "600 nits Perceived",
+      "Warranty": "1 Year Official Warranty"
+    }
+  },
+  {
+    "id": "prod-tech-13",
+    "industry": "electronics",
+    "title": "ProDock 12-in-1 Thunderbolt 4 Hub",
+    "brand": "PixelForge",
+    "category": "Computing",
+    "price": 9499,
+    "originalPrice": 11999,
+    "rating": 4.8,
+    "reviewsCount": 112,
+    "inStock": true,
+    "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1625842268584-8f3296236761?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "CNC aluminum desk dock delivering dual 4K@60Hz output, 40Gbps data throughput, 2.5G Ethernet, SD 4.0 reader, and 96W host charging.",
+    "highlights": ["40Gbps Thunderbolt 4", "Dual 4K 60Hz Display", "96W Laptop Charging"],
+    "variants": {
+      "colors": [{ "name": "Space Grey", "hex": "#475569" }],
+      "sizes": ["12-Port"]
+    },
+    "specs": {
+      "Ports": "3× TB4, 2× HDMI, 2.5G LAN, SD UHS-II",
+      "Host Power": "96W USB-C PD",
+      "Warranty": "2 Year Warranty"
+    }
+  },
+  {
+    "id": "prod-tech-14",
+    "industry": "electronics",
+    "title": "PrecisionFlow Ergonomic Wireless Mouse",
+    "brand": "PixelForge",
+    "category": "Computing",
+    "price": 3999,
+    "originalPrice": 5299,
+    "rating": 4.9,
+    "reviewsCount": 267,
+    "inStock": true,
+    "badge": "Best Seller",
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Sculpted productivity mouse with magnetic free-spin scroll wheel, 8000 DPI glass-tracking sensor, and seamless switching across 3 devices.",
+    "highlights": ["8000 DPI Glass Tracking", "MagSpeed Scroll Wheel", "70-Day USB-C Battery"],
+    "variants": {
+      "colors": [
+        { "name": "Graphite", "hex": "#334155" },
+        { "name": "Pale Silver", "hex": "#CBD5E1" }
+      ],
+      "sizes": ["Right-Hand"]
+    },
+    "specs": {
+      "Sensor": "8000 DPI Optical (Tracks on Glass)",
+      "Connectivity": "Bluetooth + 2.4GHz Dongle",
+      "Warranty": "2 Year Warranty"
+    }
+  },
+  {
+    "id": "prod-tech-15",
+    "industry": "electronics",
+    "title": "MagStand 3-in-1 Qi2 Foldable Charging Station",
+    "brand": "Voltix Labs",
+    "category": "Power & GaN",
+    "price": 4499,
+    "originalPrice": 5999,
+    "rating": 4.7,
+    "reviewsCount": 134,
+    "inStock": true,
+    "badge": "Qi2 Certified",
+    "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1609592806596-b43bada2f2d6?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Travel-ready anodized aluminum station delivering 15W magnetic Qi2 fast charging for smartphone, watch, and earbuds simultaneously.",
+    "highlights": ["15W MagSafe / Qi2", "Folds Flat for Travel", "Includes 45W GaN Brick"],
+    "variants": {
+      "colors": [
+        { "name": "Titanium", "hex": "#64748B" },
+        { "name": "Obsidian", "hex": "#0F172A" }
+      ],
+      "sizes": ["3-in-1"]
+    },
+    "specs": {
+      "Output": "15W Phone + 5W Watch + 5W Earbuds",
+      "Material": "CNC Aluminum + Silicone",
+      "Warranty": "18 Months Warranty"
+    }
+  },
+  {
+    "id": "prod-tech-16",
+    "industry": "electronics",
+    "title": "TitanCore 140W GaN 4-Port Desk Power Hub",
+    "brand": "Voltix Labs",
+    "category": "Power & GaN",
+    "price": 5199,
+    "originalPrice": 6499,
+    "rating": 4.9,
+    "reviewsCount": 89,
+    "inStock": true,
+    "badge": "High Output",
+    "image": "https://images.unsplash.com/photo-1616410011236-7a42121dd981?auto=format&fit=crop&w=800&q=80",
+    "hoverImage": "https://images.unsplash.com/photo-1609592806596-b43bada2f2d6?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1616410011236-7a42121dd981?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Single-brick 140W PD 3.1 desktop power hub engineered to run two laptops, a tablet, and phone simultaneously with dynamic wattage balancing.",
+    "highlights": ["140W PD 3.1 EPR", "3× USB-C + 1× USB-A", "Active Thermal Control"],
+    "variants": {
+      "colors": [{ "name": "Carbon Black", "hex": "#18181B" }],
+      "sizes": ["140W"]
+    },
+    "specs": {
+      "Protocol": "USB PD 3.1 / PPS / QC 5",
+      "Cable": "2m Braided 240W Cable Included",
+      "Warranty": "2 Year Replacement Warranty"
+    }
+  },
+  {
+    "id": "prod-b2b-01",
+    "industry": "wholesale",
+    "title": "Premium Arabica Roasted Coffee Beans (1kg Pack)",
+    "brand": "RoastMaster Supply",
+    "category": "Beverages & Pantry",
+    "price": 850,
+    "moq": 5,
+    "rating": 4.9,
+    "reviewsCount": 214,
+    "unitLabel": "1kg Bag",
+    "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Single-estate Chikkamagaluru washed Arabica roasted in small batches for cafés, hotels, and corporate pantries. Nitrogen-flushed valve bags lock aroma for 9 months.",
+    "bulkTiers": [
+      { "minQty": 5, "maxQty": 19, "unitPrice": 850 },
+      { "minQty": 20, "maxQty": 49, "unitPrice": 760 },
+      { "minQty": 50, "maxQty": 999, "unitPrice": 680 }
+    ],
+    "inStock": true,
+    "badge": "Top HoReCa",
+    "specs": {
+      "Origin": "Chikkamagaluru Single Estate",
+      "Roast Profile": "Medium-Dark Espresso",
+      "Shelf Life": "9 Months Sealed",
+      "HSN Code": "09012110"
+    }
+  },
+  {
+    "id": "prod-b2b-02",
+    "industry": "wholesale",
+    "title": "Aged Extra-Long Basmati Rice (25kg Sack)",
+    "brand": "Deccan Grain Co.",
+    "category": "Grains & Pulses",
+    "price": 2450,
+    "moq": 2,
+    "rating": 4.8,
+    "reviewsCount": 168,
+    "unitLabel": "25kg Sack",
+    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "24-month naturally aged 1121 Steam Basmati delivering 8.3mm average grain length and fluffy non-sticky separation ideal for catering and cloud kitchens.",
+    "bulkTiers": [
+      { "minQty": 2, "maxQty": 9, "unitPrice": 2450 },
+      { "minQty": 10, "maxQty": 24, "unitPrice": 2180 },
+      { "minQty": 25, "maxQty": 500, "unitPrice": 1990 }
+    ],
+    "inStock": true,
+    "badge": "Save 19%",
+    "specs": {
+      "Variety": "1121 Aged Steam Basmati (24 Mo)",
+      "Grain Length": "8.3mm Average Uncooked",
+      "Packaging": "Food-Grade Woven PP Sack"
+    }
+  },
+  {
+    "id": "prod-b2b-03",
+    "industry": "wholesale",
+    "title": "Cold-Pressed Extra Virgin Olive Oil (5L Tin)",
+    "brand": "TerraPure Bulk",
+    "category": "Oils & Spices",
+    "price": 3890,
+    "moq": 2,
+    "rating": 4.9,
+    "reviewsCount": 95,
+    "unitLabel": "5L Tin",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "First cold-pressed Mediterranean olive oil under 0.4% acidity, packed in UV-blocking tamper-evident 5L tins for restaurants and bakeries.",
+    "bulkTiers": [
+      { "minQty": 2, "maxQty": 5, "unitPrice": 3890 },
+      { "minQty": 6, "maxQty": 14, "unitPrice": 3520 },
+      { "minQty": 15, "maxQty": 300, "unitPrice": 3250 }
+    ],
+    "inStock": true,
+    "specs": {
+      "Acidity": "< 0.4% Free Fatty Acid",
+      "Extraction": "First Cold Press (< 27°C)",
+      "Shelf Life": "18 Months Unopened"
+    }
+  },
+  {
+    "id": "prod-b2b-04",
+    "industry": "wholesale",
+    "title": "Assam Orthodox Second Flush Loose Tea (5kg)",
+    "brand": "RoastMaster Supply",
+    "category": "Beverages & Pantry",
+    "price": 2100,
+    "moq": 3,
+    "rating": 4.7,
+    "reviewsCount": 122,
+    "unitLabel": "5kg Foil Pack",
+    "image": "https://images.unsplash.com/photo-1597481499750-3e6b22637e12?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1597481499750-3e6b22637e12?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Full-bodied malty Assam TGFOP whole-leaf tea vacuum-sealed in commercial 5kg foil pouches for consistent hotel breakfast and café brew quality.",
+    "bulkTiers": [
+      { "minQty": 3, "maxQty": 9, "unitPrice": 2100 },
+      { "minQty": 10, "maxQty": 29, "unitPrice": 1820 },
+      { "minQty": 30, "maxQty": 400, "unitPrice": 1640 }
+    ],
+    "inStock": true,
+    "specs": {
+      "Grade": "TGFOP Second Flush Orthodox",
+      "Region": "Upper Assam Valley",
+      "Packaging": "5kg Vacuum Aluminum Pouch"
+    }
+  },
+  {
+    "id": "prod-b2b-05",
+    "industry": "wholesale",
+    "title": "Organic Unpolished Toor Dal (10kg Bag)",
+    "brand": "Deccan Grain Co.",
+    "category": "Grains & Pulses",
+    "price": 1620,
+    "moq": 5,
+    "rating": 4.8,
+    "reviewsCount": 141,
+    "unitLabel": "10kg Bag",
+    "image": "https://images.unsplash.com/photo-1585996746910-5b8d8a2d5318?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1585996746910-5b8d8a2d5318?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Machine-cleaned, pesticide-free yellow pigeon peas sourced directly from Gulbarga grower collectives with zero oil or artificial polish.",
+    "bulkTiers": [
+      { "minQty": 5, "maxQty": 14, "unitPrice": 1620 },
+      { "minQty": 15, "maxQty": 39, "unitPrice": 1450 },
+      { "minQty": 40, "maxQty": 500, "unitPrice": 1340 }
+    ],
+    "inStock": true,
+    "specs": {
+      "Source": "Gulbarga, Karnataka",
+      "Processing": "Unpolished & Sortex Cleaned",
+      "HSN Code": "07136000"
+    }
+  },
+  {
+    "id": "prod-b2b-06",
+    "industry": "wholesale",
+    "title": "California Whole Almonds Grade-A (1kg Pack)",
+    "brand": "OrchardDirect B2B",
+    "category": "Dry Fruits & Nuts",
+    "price": 780,
+    "moq": 10,
+    "rating": 4.9,
+    "reviewsCount": 256,
+    "unitLabel": "1kg Pouch",
+    "image": "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Uniform 23/25 Nonpareil raw almonds ideal for artisan bakeries, sweet houses, gift hampers, and specialty grocery retail.",
+    "bulkTiers": [
+      { "minQty": 10, "maxQty": 24, "unitPrice": 780 },
+      { "minQty": 25, "maxQty": 99, "unitPrice": 695 },
+      { "minQty": 100, "maxQty": 999, "unitPrice": 630 }
+    ],
+    "inStock": true,
+    "badge": "Best Value",
+    "specs": {
+      "Size Grade": "Nonpareil 23/25 Count",
+      "Moisture": "< 5.5% Crisp Raw",
+      "Shelf Life": "12 Months Cool Storage"
+    }
+  },
+  {
+    "id": "prod-b2b-07",
+    "industry": "wholesale",
+    "title": "W320 Whole Cashew Nuts (10kg Master Carton)",
+    "brand": "OrchardDirect B2B",
+    "category": "Dry Fruits & Nuts",
+    "price": 7900,
+    "moq": 1,
+    "rating": 4.8,
+    "reviewsCount": 109,
+    "unitLabel": "10kg Carton",
+    "image": "https://images.unsplash.com/photo-1606923829579-0cb981a83e2e?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1606923829579-0cb981a83e2e?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Export-grade Mangalorean W320 ivory white whole cashews packed in two vacuum-sealed 5kg tins inside a heavy corrugated master carton.",
+    "bulkTiers": [
+      { "minQty": 1, "maxQty": 4, "unitPrice": 7900 },
+      { "minQty": 5, "maxQty": 14, "unitPrice": 7250 },
+      { "minQty": 15, "maxQty": 100, "unitPrice": 6890 }
+    ],
+    "inStock": true,
+    "specs": {
+      "Grade": "W320 Export White Wholes",
+      "Origin": "Mangaluru, Karnataka",
+      "Packing": "2× 5kg Vacuum Tins"
+    }
+  },
+  {
+    "id": "prod-b2b-08",
+    "industry": "wholesale",
+    "title": "Lakadong High-Curcumin Turmeric Powder (5kg)",
+    "brand": "TerraPure Bulk",
+    "category": "Oils & Spices",
+    "price": 1750,
+    "moq": 4,
+    "rating": 4.9,
+    "reviewsCount": 78,
+    "unitLabel": "5kg Pack",
+    "image": "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Lab-tested 7.2% curcumin heirloom Lakadong turmeric from Jaintia Hills, Meghalaya. Cold-ground to preserve vibrant aroma and golden pigment.",
+    "bulkTiers": [
+      { "minQty": 4, "maxQty": 11, "unitPrice": 1750 },
+      { "minQty": 12, "maxQty": 29, "unitPrice": 1540 },
+      { "minQty": 30, "maxQty": 300, "unitPrice": 1390 }
+    ],
+    "inStock": false,
+    "badge": "Seasonal Waitlist",
+    "specs": {
+      "Curcumin": "7.2% Lab Certified",
+      "Origin": "Jaintia Hills, Meghalaya",
+      "Grind": "Fine Cold-Milled (80 Mesh)"
+    }
+  },
+  {
+    "id": "prod-b2b-09",
+    "industry": "wholesale",
+    "title": "Barista Grade Oat Milk (Case of 12 × 1L)",
+    "brand": "RoastMaster Supply",
+    "category": "Beverages & Pantry",
+    "price": 2280,
+    "moq": 3,
+    "rating": 4.8,
+    "reviewsCount": 164,
+    "unitLabel": "12L Case",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Steams into velvety micro-foam without splitting in hot espresso or iced matcha. Ambient Tetra Pak cartons with 12-month shelf life.",
+    "bulkTiers": [
+      { "minQty": 3, "maxQty": 9, "unitPrice": 2280 },
+      { "minQty": 10, "maxQty": 24, "unitPrice": 1990 },
+      { "minQty": 25, "maxQty": 300, "unitPrice": 1820 }
+    ],
+    "inStock": true,
+    "badge": "Café Essential",
+    "specs": {
+      "Format": "12 × 1L Tetra Pak Case",
+      "Sugar": "Zero Added Sugar",
+      "Shelf Life": "12 Months Ambient"
+    }
+  },
+  {
+    "id": "prod-b2b-10",
+    "industry": "wholesale",
+    "title": "Raw Multiflora Forest Honey (10kg Jerry Can)",
+    "brand": "TerraPure Bulk",
+    "category": "Beverages & Pantry",
+    "price": 3400,
+    "moq": 2,
+    "rating": 4.9,
+    "reviewsCount": 87,
+    "unitLabel": "10kg Can",
+    "image": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "NMR-verified pure unheated honey harvested from Western Ghats apiaries for craft bakeries, breakfast buffets, and beverage bottling.",
+    "bulkTiers": [
+      { "minQty": 2, "maxQty": 5, "unitPrice": 3400 },
+      { "minQty": 6, "maxQty": 14, "unitPrice": 3050 },
+      { "minQty": 15, "maxQty": 200, "unitPrice": 2790 }
+    ],
+    "inStock": true,
+    "specs": {
+      "Purity": "NMR Lab Tested (Zero C3/C4 Sugar)",
+      "Origin": "Coorg & Nilgiri Forests",
+      "Packing": "Food-Grade 10kg HDPE Can"
+    }
+  },
+  {
+    "id": "prod-b2b-11",
+    "industry": "wholesale",
+    "title": "Chakki Fresh Sharbati Whole Wheat Atta (50kg)",
+    "brand": "Deccan Grain Co.",
+    "category": "Grains & Pulses",
+    "price": 2350,
+    "moq": 2,
+    "rating": 4.7,
+    "reviewsCount": 193,
+    "unitLabel": "50kg Sack",
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Slow stone-ground MP Sharbati wheat flour delivering superior water absorption and soft rotis for canteens, hotels, and catering kitchens.",
+    "bulkTiers": [
+      { "minQty": 2, "maxQty": 9, "unitPrice": 2350 },
+      { "minQty": 10, "maxQty": 29, "unitPrice": 2120 },
+      { "minQty": 30, "maxQty": 500, "unitPrice": 1950 }
+    ],
+    "inStock": true,
+    "specs": {
+      "Wheat Origin": "Sehore, Madhya Pradesh",
+      "Milling": "Low-Temp Stone Chakki",
+      "Shelf Life": "4 Months Cool & Dry"
+    }
+  },
+  {
+    "id": "prod-b2b-12",
+    "industry": "wholesale",
+    "title": "Kabuli Chickpeas 12mm Bold Grade (25kg)",
+    "brand": "Deccan Grain Co.",
+    "category": "Grains & Pulses",
+    "price": 3150,
+    "moq": 2,
+    "rating": 4.8,
+    "reviewsCount": 116,
+    "unitLabel": "25kg Sack",
+    "image": "https://images.unsplash.com/photo-1515543904379-3d757afe72e3?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1515543904379-3d757afe72e3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Uniform jumbo 12mm Dollar-grade Kabuli chana with quick soaking time and creamy texture ideal for hummus, curries, and retail repack.",
+    "bulkTiers": [
+      { "minQty": 2, "maxQty": 7, "unitPrice": 3150 },
+      { "minQty": 8, "maxQty": 19, "unitPrice": 2860 },
+      { "minQty": 20, "maxQty": 300, "unitPrice": 2650 }
+    ],
+    "inStock": true,
+    "badge": "High Margin",
+    "specs": {
+      "Size Count": "42/44 Bold 12mm Grade",
+      "Moisture": "< 11% Machine Cleaned",
+      "HSN Code": "07132000"
+    }
+  },
+  {
+    "id": "prod-b2b-13",
+    "industry": "wholesale",
+    "title": "Wood-Pressed Groundnut Cooking Oil (15L Tin)",
+    "brand": "TerraPure Bulk",
+    "category": "Oils & Spices",
+    "price": 2980,
+    "moq": 2,
+    "rating": 4.8,
+    "reviewsCount": 134,
+    "unitLabel": "15L Tin",
+    "image": "https://images.unsplash.com/photo-1620706857370-e1b9770e8bb1?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1620706857370-e1b9770e8bb1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Traditional Marachekku cold-pressed peanut oil with natural nutty aroma and high smoke point suitable for deep frying and sautéing.",
+    "bulkTiers": [
+      { "minQty": 2, "maxQty": 6, "unitPrice": 2980 },
+      { "minQty": 7, "maxQty": 19, "unitPrice": 2690 },
+      { "minQty": 20, "maxQty": 250, "unitPrice": 2480 }
+    ],
+    "inStock": true,
+    "specs": {
+      "Extraction": "Unrefined Wood-Pressed",
+      "Smoke Point": "230°C Commercial Frying",
+      "Packing": "Tamper-Evident 15L Tin"
+    }
+  },
+  {
+    "id": "prod-b2b-14",
+    "industry": "wholesale",
+    "title": "Malabar Tellicherry Black Pepper Bold (5kg)",
+    "brand": "TerraPure Bulk",
+    "category": "Oils & Spices",
+    "price": 3250,
+    "moq": 2,
+    "rating": 4.9,
+    "reviewsCount": 91,
+    "unitLabel": "5kg Pack",
+    "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "High-piperine TGSEB 4.75mm sun-dried Wayanad black peppercorns with rich citrusy heat packed in moisture-barrier foil sacks.",
+    "bulkTiers": [
+      { "minQty": 2, "maxQty": 5, "unitPrice": 3250 },
+      { "minQty": 6, "maxQty": 14, "unitPrice": 2950 },
+      { "minQty": 15, "maxQty": 200, "unitPrice": 2720 }
+    ],
+    "inStock": true,
+    "badge": "Export Grade",
+    "specs": {
+      "Grade": "TGSEB Bold (4.75mm+)",
+      "Origin": "Wayanad, Kerala",
+      "Shelf Life": "24 Months Sealed"
+    }
+  },
+  {
+    "id": "prod-b2b-15",
+    "industry": "wholesale",
+    "title": "Iranian Roasted Salted Pistachios (5kg Box)",
+    "brand": "OrchardDirect B2B",
+    "category": "Dry Fruits & Nuts",
+    "price": 5600,
+    "moq": 2,
+    "rating": 4.9,
+    "reviewsCount": 82,
+    "unitLabel": "5kg Carton",
+    "image": "https://images.unsplash.com/photo-1525351326368-efbb5cb6814d?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1525351326368-efbb5cb6814d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Jumbo Akbari lightly sea-salted open-shell pistachios sorted for 98%+ split rate, ideal for mithai, gelato, and gourmet gifting.",
+    "bulkTiers": [
+      { "minQty": 2, "maxQty": 5, "unitPrice": 5600 },
+      { "minQty": 6, "maxQty": 14, "unitPrice": 5120 },
+      { "minQty": 15, "maxQty": 120, "unitPrice": 4790 }
+    ],
+    "inStock": true,
+    "specs": {
+      "Variety": "Jumbo Akbari 22/24",
+      "Split Rate": "98% Naturally Open",
+      "Packing": "5kg Nitrogen-Flushed Box"
+    }
+  },
+  {
+    "id": "prod-b2b-16",
+    "industry": "wholesale",
+    "title": "Kashmiri Walnut Kernels Light Halves (5kg)",
+    "brand": "OrchardDirect B2B",
+    "category": "Dry Fruits & Nuts",
+    "price": 4850,
+    "moq": 2,
+    "rating": 4.8,
+    "reviewsCount": 69,
+    "unitLabel": "5kg Pack",
+    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "description": "Extra-light hand-cracked Kashmiri snow-white walnut halves packed with natural omega-3 oils for artisan patisseries and health food brands.",
+    "bulkTiers": [
+      { "minQty": 2, "maxQty": 5, "unitPrice": 4850 },
+      { "minQty": 6, "maxQty": 14, "unitPrice": 4420 },
+      { "minQty": 15, "maxQty": 150, "unitPrice": 4090 }
+    ],
+    "inStock": true,
+    "badge": "New Crop",
+    "specs": {
+      "Grade": "Extra Light Halves (85%+)",
+      "Origin": "Anantnag, Kashmir",
+      "Storage": "Vacuum Sealed Cool Pack"
+    }
+  }
+]

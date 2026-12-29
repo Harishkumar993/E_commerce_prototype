@@ -1,0 +1,215 @@
+{
+  "fashion": {
+    "id": "fashion",
+    "label": "D2C Fashion",
+    "shortLabel": "Fashion",
+    "focus": "Visual Focus",
+    "brandName": "ATELIER",
+    "brandTagline": "Modern Essentials & Conscious Craft",
+    "swatches": ["#FAF7F2", "#1C1917", "#A8522E", "#E5DACB"],
+    "switcherAccent": "#C67B59",
+    "paletteName": "Warm Alabaster, Obsidian & Terracotta",
+    "freeShippingThreshold": 1999,
+    "shippingFee": 99,
+    "hero": {
+      "eyebrow": "AUTUMN / WINTER EDIT · 2026",
+      "headline": "Dressed in quiet luxury, tailored for everyday ease.",
+      "subheadline": "Breathable organic weaves, relaxed silhouettes, and timeless neutral palettes built for effortless layering.",
+      "ctaPrimary": "Explore Collection",
+      "ctaSecondary": "Shop the Look",
+      "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=80",
+      "badge": "New Season Drop",
+      "stats": [
+        { "label": "Organic Cotton", "value": "100%" },
+        { "label": "Easy Exchanges", "value": "15 Days" },
+        { "label": "Avg Rating", "value": "4.8 ★" }
+      ]
+    },
+    "categories": [
+      {
+        "name": "Apparel",
+        "subtitle": "Tees, shirts & knitwear",
+        "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "name": "Outerwear",
+        "subtitle": "Blazers & linen overshirts",
+        "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "name": "Bottomwear",
+        "subtitle": "Relaxed trousers & denim",
+        "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "name": "Accessories",
+        "subtitle": "Leather totes & eyewear",
+        "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=600&q=80"
+      }
+    ],
+    "trustBadges": [
+      { "title": "Free Express Shipping", "desc": "On orders above ₹1,999", "icon": "truck" },
+      { "title": "7-Day Easy Returns", "desc": "Doorstep pickup & instant refund", "icon": "refresh" },
+      { "title": "GST Invoice Ready", "desc": "Instant digital tax invoice", "icon": "file" },
+      { "title": "Ethically Sourced", "desc": "GOTS certified fabrics", "icon": "shield" }
+    ],
+    "bundle": {
+      "title": "Shop the Look: Weekend Minimalist Edit",
+      "subtitle": "Pair our signature oversized tee, pleated linen trousers, and woven leather tote — save an extra 12% automatically.",
+      "productIds": ["prod-fashion-01", "prod-fashion-03", "prod-fashion-06"],
+      "discountPercent": 12
+    },
+    "adminOrders": [
+      { "id": "ATL-9842", "customer": "Aanya Sharma", "items": 3, "total": 5297, "status": "Shipped", "time": "14 min ago" },
+      { "id": "ATL-9841", "customer": "Rohan Kapoor", "items": 1, "total": 1299, "status": "Processing", "time": "42 min ago" },
+      { "id": "ATL-9840", "customer": "Meera Iyer", "items": 2, "total": 4898, "status": "Delivered", "time": "2 hrs ago" },
+      { "id": "ATL-9839", "customer": "Kabir Verma", "items": 2, "total": 3798, "status": "Packed", "time": "3 hrs ago" }
+    ],
+    "lowStock": [
+      { "sku": "FASH01-OLI-L", "name": "Organic Cotton Oversized Tee (Olive, L)", "stock": 4, "reorder": 25 },
+      { "sku": "FASH04-CAM-M", "name": "Tailored Wool-Blend Blazer (Camel, M)", "stock": 2, "reorder": 12 },
+      { "sku": "FASH06-TAN-OS", "name": "Full-Grain Everyday Tote (Tan)", "stock": 5, "reorder": 15 }
+    ],
+    "navCategories": ["Apparel", "Outerwear", "Bottomwear", "Accessories"],
+    "promoHint": "DEMO10 (10% off) · WELCOME200 (₹200 off)",
+    "footerNote": "Crafted for modern D2C apparel & lifestyle brands."
+  },
+  "electronics": {
+    "id": "electronics",
+    "label": "Electronics",
+    "shortLabel": "Electronics",
+    "focus": "Spec Focus",
+    "brandName": "VOLTIX",
+    "brandTagline": "Precision Audio, Computing & Smart Tech",
+    "swatches": ["#F3F6FB", "#2563EB", "#0891B2", "#0B1220"],
+    "switcherAccent": "#3B82F6",
+    "paletteName": "Cool Slate Mist, Midnight & Electric Cobalt",
+    "freeShippingThreshold": 2499,
+    "shippingFee": 149,
+    "hero": {
+      "eyebrow": "FLAGSHIP TECH LAB · NO-COST EMI",
+      "headline": "Engineered for speed, clarity, and all-day battery.",
+      "subheadline": "Compare side-by-side specifications, verified benchmark ratings, and flexible 12-month EMI plans before you checkout.",
+      "ctaPrimary": "Browse Tech Catalog",
+      "ctaSecondary": "Compare Models",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=80",
+      "badge": "Up to 30% Off + EMI",
+      "stats": [
+        { "label": "Official Warranty", "value": "1–2 Yrs" },
+        { "label": "No-Cost EMI", "value": "12 Mos" },
+        { "label": "Same-Day Dispatch", "value": "24 Hrs" }
+      ]
+    },
+    "categories": [
+      {
+        "name": "Audio",
+        "subtitle": "ANC headphones & earbuds",
+        "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "name": "Wearables",
+        "subtitle": "AMOLED smartwatches & bands",
+        "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "name": "Computing",
+        "subtitle": "Monitors, hubs & keyboards",
+        "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "name": "Power & GaN",
+        "subtitle": "Chargers & power banks",
+        "image": "https://images.unsplash.com/photo-1609592806596-b43bada2f2d6?auto=format&fit=crop&w=600&q=80"
+      }
+    ],
+    "trustBadges": [
+      { "title": "1-Year Official Warranty", "desc": "Authorized service centers across India", "icon": "shield" },
+      { "title": "No-Cost EMI Available", "desc": "Split payments up to 12 months", "icon": "credit" },
+      { "title": "Free Insured Delivery", "desc": "Orders above ₹2,499 protected", "icon": "truck" },
+      { "title": "GST Business Invoice", "desc": "Claim 18% input tax credit", "icon": "file" }
+    ],
+    "adminOrders": [
+      { "id": "VTX-4409", "customer": "Arjun Nair", "items": 1, "total": 24999, "status": "Shipped", "time": "9 min ago" },
+      { "id": "VTX-4408", "customer": "Priya Menon", "items": 2, "total": 9998, "status": "Processing", "time": "31 min ago" },
+      { "id": "VTX-4407", "customer": "Siddharth Rao", "items": 1, "total": 6499, "status": "Delivered", "time": "1 hr ago" },
+      { "id": "VTX-4406", "customer": "Neha Kulkarni", "items": 3, "total": 14497, "status": "Packed", "time": "4 hrs ago" }
+    ],
+    "lowStock": [
+      { "sku": "TECH01-MID-OS", "name": "ProSound ANC Wireless Headphones", "stock": 3, "reorder": 20 },
+      { "sku": "TECH03-SLV-27", "name": "UltraView 27\" 4K IPS Monitor", "stock": 2, "reorder": 10 },
+      { "sku": "TECH05-BLK-100", "name": "VoltCharge 100W GaN Charger", "stock": 6, "reorder": 30 }
+    ],
+    "navCategories": ["Audio", "Wearables", "Computing", "Power & GaN"],
+    "promoHint": "DEMO10 (10% off) · WELCOME200 (₹200 off)",
+    "footerNote": "Built for high-conversion electronics & gadget retail."
+  },
+  "wholesale": {
+    "id": "wholesale",
+    "label": "B2B Wholesale",
+    "shortLabel": "Wholesale",
+    "focus": "Bulk Focus",
+    "brandName": "HARVEST PRO",
+    "brandTagline": "Direct-Trade Pantry, HoReCa & Bulk Supply",
+    "swatches": ["#F2F6F3", "#0B6B43", "#C26B09", "#12261A"],
+    "switcherAccent": "#10B981",
+    "paletteName": "Sage White, Deep Emerald & Harvest Amber",
+    "freeShippingThreshold": 5000,
+    "shippingFee": 249,
+    "hero": {
+      "eyebrow": "B2B WHOLESALE & HORECA PORTAL",
+      "headline": "Fresh bulk pantry supply with automatic tiered pricing.",
+      "subheadline": "Order cartons directly from verified estates and mills. Save up to 24% on volume slabs with instant GST-ready invoicing.",
+      "ctaPrimary": "Open Bulk Catalog",
+      "ctaSecondary": "Request Bulk Quote",
+      "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=1200&q=80",
+      "badge": "Volume Slabs Live",
+      "stats": [
+        { "label": "Bulk Savings", "value": "Up to 24%" },
+        { "label": "GST Input Credit", "value": "100%" },
+        { "label": "Credit Terms", "value": "Net-30" }
+      ]
+    },
+    "categories": [
+      {
+        "name": "Beverages & Pantry",
+        "subtitle": "Coffee, teas & syrups",
+        "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "name": "Grains & Pulses",
+        "subtitle": "Rice, lentils & flours",
+        "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "name": "Oils & Spices",
+        "subtitle": "Cold-pressed oils & whole spices",
+        "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "name": "Dry Fruits & Nuts",
+        "subtitle": "Grade-A almonds & cashews",
+        "image": "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?auto=format&fit=crop&w=600&q=80"
+      }
+    ],
+    "trustBadges": [
+      { "title": "Tiered Slab Pricing", "desc": "Automatic discounts on 10–50+ units", "icon": "layers" },
+      { "title": "GST Invoice & HSN", "desc": "Compliant B2B billing on every order", "icon": "file" },
+      { "title": "Free Freight Above ₹5,000", "desc": "Scheduled pallet & carton delivery", "icon": "truck" },
+      { "title": "Dedicated Account Desk", "desc": "Custom quotes within 2 business hours", "icon": "shield" }
+    ],
+    "adminOrders": [
+      { "id": "HVP-2218", "customer": "Cafe Botanica LLP", "items": 25, "total": 19000, "status": "Dispatched", "time": "22 min ago" },
+      { "id": "HVP-2217", "customer": "Deccan Spice Mart", "items": 40, "total": 26400, "status": "Processing", "time": "1 hr ago" },
+      { "id": "HVP-2216", "customer": "GreenLeaf Kitchens", "items": 18, "total": 11520, "status": "Delivered", "time": "3 hrs ago" },
+      { "id": "HVP-2215", "customer": "Metro Bistro Group", "items": 60, "total": 40800, "status": "Packed", "time": "5 hrs ago" }
+    ],
+    "lowStock": [
+      { "sku": "B2B01-ARB-1KG", "name": "Premium Arabica Coffee Beans (1kg)", "stock": 14, "reorder": 80 },
+      { "sku": "B2B03-EVOO-5L", "name": "Cold-Pressed Extra Virgin Olive Oil (5L)", "stock": 8, "reorder": 40 },
+      { "sku": "B2B06-ALM-1KG", "name": "California Whole Almonds Grade-A (1kg)", "stock": 11, "reorder": 60 }
+    ],
+    "navCategories": ["Beverages & Pantry", "Grains & Pulses", "Oils & Spices", "Dry Fruits & Nuts"],
+    "promoHint": "DEMO10 (10% off) · WELCOME200 (₹200 off)",
+    "footerNote": "Designed for wholesale distributors, cafés & grocery chains."
+  }
+}

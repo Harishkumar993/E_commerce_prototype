@@ -1,0 +1,268 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: var(--theme-bg);
+  --color-surface: var(--theme-surface);
+  --color-surface-alt: var(--theme-surface-alt);
+  --color-line: var(--theme-border);
+  --color-ink: var(--theme-ink);
+  --color-ink-muted: var(--theme-ink-muted);
+  --color-primary: var(--theme-primary);
+  --color-primary-hover: var(--theme-primary-hover);
+  --color-primary-fg: var(--theme-primary-fg);
+  --color-accent: var(--theme-accent);
+  --color-accent-soft: var(--theme-accent-soft);
+  --color-accent-fg: var(--theme-accent-fg);
+  --color-badge: var(--theme-badge-bg);
+  --color-badge-fg: var(--theme-badge-fg);
+  --color-ring: var(--theme-ring);
+  --color-header-bg: var(--theme-header-bg);
+  --color-header-fg: var(--theme-header-fg);
+  --color-footer-bg: var(--theme-footer-bg);
+  --color-footer-fg: var(--theme-footer-fg);
+  --font-display: var(--theme-font-display);
+  --font-body: var(--theme-font-body);
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Default fallback tokens (overridden dynamically per Category × Design × Palette) */
+:root {
+  --theme-bg: #090c12;
+  --theme-surface: #101622;
+  --theme-surface-alt: #182133;
+  --theme-border: #253147;
+  --theme-ink: #f1f5f9;
+  --theme-ink-muted: #94a3b8;
+  --theme-primary: #3b82f6;
+  --theme-primary-hover: #2563eb;
+  --theme-primary-fg: #ffffff;
+  --theme-accent: #22d3ee;
+  --theme-accent-soft: rgba(34, 211, 238, 0.14);
+  --theme-accent-fg: #090c12;
+  --theme-badge-bg: rgba(59, 130, 246, 0.2);
+  --theme-badge-fg: #93c5fd;
+  --theme-ring: #3b82f6;
+  --theme-hero-from: #090e1c;
+  --theme-hero-to: #1e3a8a;
+  --theme-header-bg: rgba(9, 12, 18, 0.92);
+  --theme-header-fg: #f1f5f9;
+  --theme-footer-bg: #06080d;
+  --theme-footer-fg: #cbd5e1;
+  --theme-card-radius: 0.875rem;
+  --theme-btn-radius: 0.625rem;
+  --theme-font-display: "Space Grotesk", system-ui, sans-serif;
+  --theme-font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --theme-shadow-card: 0 14px 34px -18px rgba(0, 0, 0, 0.4);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--theme-font-body);
+    background-color: var(--theme-bg);
+    color: var(--theme-ink);
+    overflow-x: hidden;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--theme-bg);
+    color: var(--theme-ink);
+    overflow-x: hidden;
+    transition: background-color 280ms ease, color 220ms ease;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--theme-font-display);
+  }
+}
+
+.theme-surface-transition {
+  transition: background-color 260ms ease, border-color 260ms ease, color 220ms ease, box-shadow 260ms ease;
+}
+
+.theme-hero-gradient {
+  background: linear-gradient(125deg, var(--theme-hero-from) 0%, var(--theme-hero-to) 100%);
+}
+
+.theme-header-surface {
+  background-color: var(--theme-header-bg);
+  color: var(--theme-header-fg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.theme-footer-surface {
+  background-color: var(--theme-footer-bg);
+  color: var(--theme-footer-fg);
+}
+
+.theme-card {
+  border-radius: var(--theme-card-radius);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+  transition: transform 240ms ease, box-shadow 240ms ease, border-color 240ms ease, background-color 240ms ease;
+}
+
+.theme-card:hover {
+  box-shadow: var(--theme-shadow-card);
+}
+
+.theme-btn {
+  border-radius: var(--theme-btn-radius);
+}
+
+/* Range slider */
+input[type="range"].theme-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--theme-border);
+  outline: none;
+}
+
+input[type="range"].theme-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--theme-primary);
+  border: 2px solid var(--theme-surface);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.24);
+  cursor: pointer;
+}
+
+input[type="range"].theme-range::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--theme-primary);
+  border: 2px solid var(--theme-surface);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.24);
+  cursor: pointer;
+}
+
+/* =====================================================================
+   AUTHENTIC 412px MOBILE PREVIEW FRAME
+   Prevents desktop Tailwind lg:/md: classes from breaking inside the frame
+   ===================================================================== */
+.mobile-preview-shell {
+  width: 100%;
+  max-width: 412px;
+  margin: 20px auto 36px;
+  border-radius: 40px;
+  border: 10px solid #181c24;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.12),
+    0 30px 70px -20px rgba(0, 0, 0, 0.65);
+  overflow-x: hidden;
+  overflow-y: auto;
+  max-height: calc(100vh - 76px);
+  background: var(--theme-bg);
+  position: relative;
+}
+
+/* Hide desktop nav docks and force mobile menus inside 412px preview */
+.mobile-preview-shell .desktop-only-preview {
+  display: none !important;
+}
+.mobile-preview-shell .mobile-only-preview {
+  display: flex !important;
+}
+.mobile-preview-shell .force-mobile-stack {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+.mobile-preview-shell .force-mobile-2col {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+.mobile-preview-shell .force-mobile-col-flex {
+  flex-direction: column !important;
+  align-items: stretch !important;
+}
+.mobile-preview-shell .force-mobile-span-full {
+  grid-column: span 1 / span 1 !important;
+}
+.mobile-preview-shell .force-mobile-h1 {
+  font-size: 1.85rem !important;
+  line-height: 1.12 !important;
+}
+.mobile-preview-shell .force-mobile-hero-pad {
+  padding: 1.25rem !important;
+  min-height: auto !important;
+}
+.mobile-preview-shell .force-mobile-section-pad {
+  padding-left: 1rem !important;
+  padding-right: 1rem !important;
+}
+.mobile-preview-shell .force-mobile-hide {
+  display: none !important;
+}
+
+/* Force product card grids to 1 column cleanly inside 412px preview */
+.mobile-preview-shell .store-product-grid {
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 1rem !important;
+}
+.mobile-preview-shell .force-mobile-media {
+  width: 100% !important;
+  height: 11rem !important;
+}
+.mobile-preview-shell .force-mobile-row {
+  flex-direction: row !important;
+  align-items: center !important;
+  border-top: 1px solid var(--theme-border) !important;
+  padding-top: 0.625rem !important;
+}
+
+/* Animations */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in-scale {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes scan-line {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(300%); }
+}
+
+@keyframes subtle-pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+.animate-fade-in {
+  animation: fade-in 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-in-scale {
+  animation: fade-in-scale 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-scan-line {
+  animation: scan-line 2.4s linear infinite;
+}
+
+/* Futuristic architectural fine grid */
+.futuristic-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Subtle custom scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
